@@ -18,6 +18,8 @@ Publique o conteúdo de `dist/` em qualquer hospedagem estática **com compress�
 
 Cada envio para a branch `main` roda os testes, compila e publica sozinho (`.github/workflows/publicar.yml`). Se um teste falhar, o site no ar continua como estava.
 
+Em Settings > Pages, o campo **Source** precisa estar em **GitHub Actions**. Em "Deploy from a branch" o GitHub publica o código sem compilar e a página abre em branco.
+
 ## Atualizar preços, produtos e disponibilidade
 
 O site **não** acompanha a Brendi sozinho: os preços são uma fotografia do dia da importação (a data aparece no rodapé). Quando a loja mudar algo:
