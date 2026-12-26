@@ -1,0 +1,4970 @@
+{
+ "updatedAt": "2026-12-26",
+ "store": {
+  "name": "Soares Açaí",
+  "officialUrl": "https://menu.brendi.com.br/soares-acai",
+  "cashbackPercent": 2,
+  "payments": [
+   "Pix",
+   "Dinheiro",
+   "Crédito (Mastercard, Elo, Visa)",
+   "Débito (Mastercard, Elo, Visa)"
+  ],
+  "units": [
+   {
+    "id": "vl3g7jazRJ6GxD0dmNg4",
+    "name": "Soares Açaí Birigui",
+    "address": "Rua Benedito da Souza Guimarães, 380, Eurico Caetano, Birigui - SP",
+    "whatsapp": "5518997720485",
+    "hours": [
+     {
+      "day": 0,
+      "open": "16:00",
+      "close": "22:30"
+     },
+     {
+      "day": 1,
+      "open": "14:00",
+      "close": "23:00"
+     },
+     {
+      "day": 2,
+      "open": "14:00",
+      "close": "23:00"
+     },
+     {
+      "day": 3,
+      "open": "14:00",
+      "close": "23:00"
+     },
+     {
+      "day": 6,
+      "open": "18:00",
+      "close": "23:00"
+     }
+    ],
+    "timezone": "America/Sao_Paulo",
+    "delivery": true,
+    "pickup": true,
+    "minOrder": 1499,
+    "deliveryFee": null,
+    "deliveryTiers": [
+     {
+      "upTo": 500,
+      "fee": 0,
+      "minutes": [
+       40,
+       50
+      ]
+     },
+     {
+      "upTo": 1000,
+      "fee": 300,
+      "minutes": [
+       45,
+       55
+      ]
+     },
+     {
+      "upTo": 3000,
+      "fee": 300,
+      "minutes": [
+       55,
+       65
+      ]
+     },
+     {
+      "upTo": 4000,
+      "fee": 400,
+      "minutes": [
+       55,
+       65
+      ]
+     },
+     {
+      "upTo": 5000,
+      "fee": 500,
+      "minutes": [
+       55,
+       65
+      ]
+     },
+     {
+      "upTo": 6000,
+      "fee": 600,
+      "minutes": [
+       55,
+       65
+      ]
+     },
+     {
+      "upTo": 7000,
+      "fee": 600,
+      "minutes": [
+       70,
+       80
+      ]
+     },
+     {
+      "upTo": 8000,
+      "fee": 800,
+      "minutes": [
+       70,
+       80
+      ]
+     }
+    ],
+    "pickupMinutes": [
+     35,
+     40
+    ]
+   }
+  ]
+ },
+ "builderProductId": "copo-de-acai",
+ "heroProductId": "perfeicao",
+ "combosCategoryId": "compartilhar",
+ "categories": [
+  {
+   "id": "promocoes",
+   "name": "Promoção do dia",
+   "layout": "vitrine"
+  },
+  {
+   "id": "mais-pedidos",
+   "name": "Mais pedidos do Soares"
+  },
+  {
+   "id": "monte",
+   "name": "Monte seu açaí",
+   "description": "Comece pelo tamanho. Frutas, cremes, cereais e caldas entram como adicionais, cada um com seu preço.",
+   "layout": "vitrine"
+  },
+  {
+   "id": "complementos",
+   "name": "Copo com complementos",
+   "description": "Fruta, cobertura, leite condensado e dois acompanhamentos já no preço.",
+   "layout": "tamanhos"
+  },
+  {
+   "id": "tentacoes",
+   "name": "Tentações"
+  },
+  {
+   "id": "compartilhar",
+   "name": "Para compartilhar",
+   "layout": "vitrine"
+  },
+  {
+   "id": "gelados",
+   "name": "Sorvetes, vitaminas e milk-shakes"
+  },
+  {
+   "id": "bebidas",
+   "name": "Bebidas",
+   "description": "A loja não entrega pedidos só de bebidas.",
+   "layout": "lista",
+   "suggest": true,
+   "onlyWithFood": true
+  }
+ ],
+ "products": [
+  {
+   "id": "copo-de-acai",
+   "categoryId": "monte",
+   "name": "Copo de açaí",
+   "description": "Açaí puro com os adicionais que você escolher.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-AHhhHqzex9oz30x8sq6u",
+   "cutout": "fotos/recorte-copo-acai.webp",
+   "groups": [
+    "HjIQWHthhdTGn1TtzlwB",
+    "WUZcz7quQHTv8z4B5Lii",
+    "dNgUNIwkZwRmlGfT9cVQ",
+    "6KeUqnnF7LU2RgRX5tGU",
+    "pcin1zaivMyDpzHsS7Gl",
+    "Udu5H22fb5qE0mcT3UFL",
+    "Rq1RDpadQtvDvZQTkjti",
+    "ytzDgdkaIuy7GaTc5VdT",
+    "2A9TBImiuCquLsd1G6I8"
+   ],
+   "topSeller": true,
+   "builder": true
+  },
+  {
+   "id": "monte-marmita",
+   "categoryId": "monte",
+   "name": "Monte sua marmita",
+   "description": "Açaí ou sorvete com os adicionais que você ama. Média com 500 g de massa, grande com 800 g, fora os adicionais. A loja sugere pelo menos 4 acompanhamentos.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-mRaOp2JUj3XkNze4iYhl",
+   "groups": [
+    "FcbYtKFFUblsSSxeCsGA",
+    "pczNBdhyWvqVTBnnrA64",
+    "dNgUNIwkZwRmlGfT9cVQ",
+    "6KeUqnnF7LU2RgRX5tGU",
+    "pcin1zaivMyDpzHsS7Gl",
+    "Udu5H22fb5qE0mcT3UFL",
+    "bN4Zlx372aGpGXuBxsnl",
+    "Rq1RDpadQtvDvZQTkjti",
+    "ytzDgdkaIuy7GaTc5VdT",
+    "2A9TBImiuCquLsd1G6I8"
+   ],
+   "serves": 2,
+   "art": "tigela"
+  },
+  {
+   "id": "sorvete-acai",
+   "categoryId": "monte",
+   "name": "Sorvete com açaí",
+   "description": "Dois sabores de massa no mesmo copo, com os adicionais que você quiser.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-QH97IlplkQoyaAKj6pj6",
+   "groups": [
+    "SWveMhI2iKDFi9Uj1pdr",
+    "LsNuAGcet1fLEVFgrP8v",
+    "dNgUNIwkZwRmlGfT9cVQ",
+    "6KeUqnnF7LU2RgRX5tGU",
+    "pcin1zaivMyDpzHsS7Gl",
+    "Udu5H22fb5qE0mcT3UFL",
+    "Rq1RDpadQtvDvZQTkjti",
+    "ytzDgdkaIuy7GaTc5VdT",
+    "bN4Zlx372aGpGXuBxsnl",
+    "2A9TBImiuCquLsd1G6I8"
+   ],
+   "builder": true
+  },
+  {
+   "id": "agua-mineral",
+   "categoryId": "bebidas",
+   "name": "Água mineral",
+   "description": "Geladinha",
+   "price": 450,
+   "available": true,
+   "image": "fotos/p-rRxIU9LV6WiAJ0nvHl1e",
+   "groups": [],
+   "art": "bebida"
+  },
+  {
+   "id": "agua-com-gas",
+   "categoryId": "bebidas",
+   "name": "Água com gás",
+   "description": "Geladinha",
+   "price": 500,
+   "available": true,
+   "image": "fotos/p-Tnvqj3s0VxKTFr2PYnBk",
+   "groups": [],
+   "art": "bebida"
+  },
+  {
+   "id": "acai-300-ml-complementos",
+   "categoryId": "complementos",
+   "name": "Copo com complementos 300 ml",
+   "description": "1 fruta, 1 cobertura, 2 acompanhamentos e leite condensado",
+   "price": 2190,
+   "originalPrice": 2390,
+   "available": true,
+   "image": "fotos/p-UE4dDBU5Dp36d4MG5mR0",
+   "groups": [
+    "VjKzCDtl5dz0LDMvgsos",
+    "xlPCJKjftf1kJXct7vFn",
+    "JJryxaass0CrPuf9OXBz",
+    "krYa593i2tFpKQqXPPed",
+    "v8L8GHWQBQnsHxKN18t5",
+    "Udu5H22fb5qE0mcT3UFL",
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "builder": true,
+   "family": "complementos",
+   "sizeLabel": "300 ml",
+   "volumeMl": 300
+  },
+  {
+   "id": "acai-400-ml-complementos",
+   "categoryId": "complementos",
+   "name": "Copo com complementos 400 ml",
+   "description": "1 fruta, 1 cobertura, 2 acompanhamentos e leite condensado",
+   "price": 2490,
+   "originalPrice": 2690,
+   "available": true,
+   "image": "fotos/p-UE4dDBU5Dp36d4MG5mR0",
+   "groups": [
+    "VjKzCDtl5dz0LDMvgsos",
+    "xlPCJKjftf1kJXct7vFn",
+    "JJryxaass0CrPuf9OXBz",
+    "krYa593i2tFpKQqXPPed",
+    "v8L8GHWQBQnsHxKN18t5",
+    "ZxaQHTBOxa4I3DyWBCkU",
+    "Udu5H22fb5qE0mcT3UFL"
+   ],
+   "builder": true,
+   "family": "complementos",
+   "sizeLabel": "400 ml",
+   "volumeMl": 400
+  },
+  {
+   "id": "acai-500-ml-complementos",
+   "categoryId": "complementos",
+   "name": "Copo com complementos 500 ml",
+   "description": "2 frutas, 1 cobertura, 2 acompanhamentos e leite condensado",
+   "price": 2690,
+   "originalPrice": 2890,
+   "available": true,
+   "image": "fotos/p-UE4dDBU5Dp36d4MG5mR0",
+   "groups": [
+    "VjKzCDtl5dz0LDMvgsos",
+    "xlPCJKjftf1kJXct7vFn",
+    "JJryxaass0CrPuf9OXBz",
+    "pvo1mFqWYXYneQoYC3LE",
+    "v8L8GHWQBQnsHxKN18t5",
+    "ZxaQHTBOxa4I3DyWBCkU",
+    "Udu5H22fb5qE0mcT3UFL"
+   ],
+   "builder": true,
+   "family": "complementos",
+   "sizeLabel": "500 ml",
+   "volumeMl": 500
+  },
+  {
+   "id": "acai-700-ml-complementos",
+   "categoryId": "complementos",
+   "name": "Copo com complementos 700 ml",
+   "description": "2 frutas, 1 cobertura, 2 acompanhamentos e leite condensado",
+   "price": 3081,
+   "originalPrice": 3390,
+   "available": true,
+   "image": "fotos/p-UE4dDBU5Dp36d4MG5mR0",
+   "groups": [
+    "VjKzCDtl5dz0LDMvgsos",
+    "xlPCJKjftf1kJXct7vFn",
+    "JJryxaass0CrPuf9OXBz",
+    "pvo1mFqWYXYneQoYC3LE",
+    "v8L8GHWQBQnsHxKN18t5",
+    "ZxaQHTBOxa4I3DyWBCkU",
+    "Udu5H22fb5qE0mcT3UFL"
+   ],
+   "builder": true,
+   "family": "complementos",
+   "sizeLabel": "700 ml",
+   "volumeMl": 700
+  },
+  {
+   "id": "perfeicao",
+   "categoryId": "tentacoes",
+   "name": "Perfeição",
+   "description": "Camadas de açaí natural, leite condensado, creme de ninho e uva verde.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-TsktV40FzSfa30LxUnkh",
+   "cutout": "fotos/recorte-perfeicao.webp",
+   "groups": [
+    "v6TkyRuSsk0xT0PhW9KE",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "napolitano",
+   "categoryId": "tentacoes",
+   "name": "Napolitano",
+   "description": "Açaí natural, creme de Ninho, creme de morango, creme de avelã.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-UMYmlonZBMP78qgNEmbE",
+   "groups": [
+    "F9HqSequwqL9nK6lnQxh",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "amendoim",
+   "categoryId": "tentacoes",
+   "name": "Amendoim",
+   "description": "Açaí natural cremoso, creme de amendoim, leite em pó e amendoim triturado.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-D7DvkMTiMM2BazjsoIlG",
+   "groups": [
+    "f0wnnGSBz9n7rvPvogjL",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ],
+   "comboId": "2-amendoim-combo"
+  },
+  {
+   "id": "power",
+   "categoryId": "tentacoes",
+   "name": "Power",
+   "description": "Açaí cremoso, cobertura de chocolate, leite em pó, creme de avelã e Choco Power Ball.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-wsCKDSLU4nR0n1NYDhkk",
+   "groups": [
+    "6czAOmmAu0s7hawkxRav",
+    "suvOtbxy1Njodem0gk6a",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej"
+   ]
+  },
+  {
+   "id": "ovomaltine",
+   "categoryId": "tentacoes",
+   "name": "Ovomaltine",
+   "description": "Açaí, creme de avelã, Ovomaltine, leite em pó, leite condensado e uma fruta.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-AXOvOfGQeUlZyzoh3rrw",
+   "groups": [
+    "j18UBrGBwrF488g9YmNg",
+    "VKG3cGPdBeJ4TKuUMuuO",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ],
+   "comboId": "2-ovomaltine-500-combo"
+  },
+  {
+   "id": "chocopower",
+   "categoryId": "tentacoes",
+   "name": "ChocoPower",
+   "description": "Açaí, creme de avelã, Choco Power Ball, leite condensado e cobertura de chocolate.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-Y4sHSJE2TQJkF3mmqqVQ",
+   "groups": [
+    "xxErkgzlxUgdDDCqVZ3s",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ],
+   "comboId": "2-chocopower-500-combo"
+  },
+  {
+   "id": "sucrilhos",
+   "categoryId": "tentacoes",
+   "name": "Sucrilhos",
+   "description": "Açaí natural cremoso, leite em pó, leite condensado e sucrilhos",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-WRHca2e1vOLvITaGlyXV",
+   "groups": [
+    "lM8cIg0HEeHuQ0J2vuJw",
+    "zOebzbJtMhjFMjcgt0Ha"
+   ]
+  },
+  {
+   "id": "delicia-de-banana",
+   "categoryId": "tentacoes",
+   "name": "Delícia de banana",
+   "description": "Açaí cremoso, leite condensado, leite em pó e banana.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-s1O9yfZtbm8tJSCdUpFp",
+   "groups": [
+    "7dc9vEV3OQXL12oLyJoy",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "zOebzbJtMhjFMjcgt0Ha"
+   ],
+   "topSeller": true
+  },
+  {
+   "id": "trufado-de-nutella",
+   "categoryId": "tentacoes",
+   "name": "Trufado de Nutella",
+   "description": "Nutella original nas laterais e na finalização. Leite em pó e uma fruta nas camadas.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-KMxnDR65TxxwUzVAPwyP",
+   "groups": [
+    "PiaIL1C9P0JlwJEGEFeU",
+    "EdC9bEcVHukNmYtpd3bS",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "suvOtbxy1Njodem0gk6a"
+   ]
+  },
+  {
+   "id": "acai-pacoquita",
+   "categoryId": "tentacoes",
+   "name": "Açaí Paçoquita",
+   "description": "Açaí cremoso, leite condensado, leite em pó e Paçoquita original.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-oWPiauKjlitwfqwfIMKD",
+   "groups": [
+    "LWyMCPD9Jzvs8Tcvv4VX",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "zOebzbJtMhjFMjcgt0Ha"
+   ]
+  },
+  {
+   "id": "ninho",
+   "categoryId": "tentacoes",
+   "name": "Ninho",
+   "description": "Camadas de açaí, creme de ninho, leite condensado, leite em pó e Sucrilhos.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-jO3FAzJ74Sxter9ZHH66",
+   "groups": [
+    "fjEaZ4KvfsxWqXFwhF6M",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "2-ovomaltine-500-combo",
+   "categoryId": "compartilhar",
+   "name": "Dois Ovomaltine de 500 ml",
+   "description": "Açaí natural, creme de avelã, leite em pó, Ovomaltine, leite condensado e uma fruta por copo.",
+   "price": 4999,
+   "originalPrice": 6000,
+   "available": true,
+   "image": "fotos/p-jDjsrmqPOcllZ8mbPEd2",
+   "groups": [
+    "D9JS0pNq4KibEn49vBff",
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "art": "combo"
+  },
+  {
+   "id": "2-tradicional-500-ml-combo",
+   "categoryId": "compartilhar",
+   "name": "Dois Tradicionais de 500 ml",
+   "description": "Açaí natural, leite em pó e leite condensado. Granola, morango e banana na finalização.",
+   "notice": "Estamos sem morango, apenas banana",
+   "price": 3990,
+   "originalPrice": 4800,
+   "available": true,
+   "image": "fotos/p-33pnGj0wUQmf4gN40Hu2",
+   "groups": [
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "topSeller": true,
+   "art": "combo"
+  },
+  {
+   "id": "2-chocopower-500-combo",
+   "categoryId": "compartilhar",
+   "name": "Dois ChocoPower de 500 ml",
+   "description": "Açaí natural, leite condensado, calda de chocolate, Choco Power Ball e creme de avelã.",
+   "price": 4999,
+   "originalPrice": 6000,
+   "available": true,
+   "image": "fotos/p-UDAANcFI8Aq0XZKIYW73",
+   "groups": [
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "art": "combo"
+  },
+  {
+   "id": "marmita",
+   "categoryId": "compartilhar",
+   "name": "Marmita",
+   "description": "Açaí ou sorvete com leite em pó e leite condensado. Peso aproximado: média 700 g, grande 1 kg.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-RomrR4VXk10iAiZ4AzXL",
+   "groups": [
+    "hK8X6KTBbu3PcElpDn4T",
+    "qoP9JkqONJFZZDIMMScl",
+    "GbbYkBWWAiCl2cWsIaxV",
+    "29sK31Q6GJaFmHQuA5rB",
+    "jBwN4R1RwmGTqjysYSHM",
+    "zB0UcqpmwqMxzdKzjsH4",
+    "RsUteB1uo90igOBYPZey",
+    "eKAVOywTsLxsIZ7Ytnik",
+    "Vu3Yi3aMFX48iEpQHEZN"
+   ],
+   "serves": 4,
+   "art": "tigela"
+  },
+  {
+   "id": "2-kitkat-500-combo",
+   "categoryId": "compartilhar",
+   "name": "Dois KitKat de 500 ml",
+   "description": "Açaí natural, leite em pó, leite condensado, creme de avelã e KitKat.",
+   "price": 4499,
+   "originalPrice": 5800,
+   "available": true,
+   "image": "fotos/p-01LLJNhE1oBtjRGadFaB",
+   "groups": [
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "art": "combo"
+  },
+  {
+   "id": "2-amendoim-combo",
+   "categoryId": "compartilhar",
+   "name": "Dois Amendoim de 500 ml",
+   "description": "Açaí natural cremoso, creme de amendoim, leite em pó e amendoim triturado.",
+   "price": 4290,
+   "originalPrice": 5200,
+   "available": true,
+   "image": "fotos/p-UUyPkX1bvT8P9E9ICnRX",
+   "groups": [
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "art": "combo"
+  },
+  {
+   "id": "tradicional",
+   "categoryId": "mais-pedidos",
+   "name": "Tradicional",
+   "description": "Açaí, leite em pó e leite condensado nas camadas. Morango, banana e granola na finalização.",
+   "notice": "Estamos sem morango, apenas banana",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-Vgi4vlX6vAU9frLI2ESO",
+   "groups": [
+    "6uYH8jI7fPR5e5mQbLHq",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "zOebzbJtMhjFMjcgt0Ha"
+   ],
+   "comboId": "2-tradicional-500-ml-combo"
+  },
+  {
+   "id": "kit-kat",
+   "categoryId": "mais-pedidos",
+   "name": "KitKat",
+   "description": "Açaí, creme de avelã, leite em pó, leite condensado e KitKat.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-hOjJi1ADmk4cLuuxRv5H",
+   "groups": [
+    "YY9AnCVGHss85DhzPIxq",
+    "dNgUNIwkZwRmlGfT9cVQ",
+    "6KeUqnnF7LU2RgRX5tGU",
+    "pcin1zaivMyDpzHsS7Gl",
+    "Udu5H22fb5qE0mcT3UFL",
+    "Rq1RDpadQtvDvZQTkjti",
+    "ytzDgdkaIuy7GaTc5VdT",
+    "2A9TBImiuCquLsd1G6I8"
+   ],
+   "comboId": "2-kitkat-500-combo"
+  },
+  {
+   "id": "sorvete-trufado",
+   "categoryId": "gelados",
+   "name": "Sorvete trufado",
+   "description": "Escolha o sorvete, a cobertura, o creme e o confete.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-ey1DnLPsgTqmgTTvKsmt",
+   "groups": [
+    "It1BiJojGfWOR5uLC6TJ",
+    "dFR3K4dDIL6PPgPV5gtt",
+    "HSOjctCWqfpxN78SesZo",
+    "NyUxEWdXhVSGOjOaw8xI",
+    "lMGjCesMIb45HsIB4BgC",
+    "lrqAuh2E45ZuPEtiQOts",
+    "c4sXo7AMaEeTrtcAOqSL"
+   ]
+  },
+  {
+   "id": "vitamina-de-acai",
+   "categoryId": "gelados",
+   "name": "Vitamina de açaí",
+   "description": "Açaí natural batido com leite em pó, leite integral e uma fruta. No copo ou na garrafa.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-9aZFumlfqgy2OSPDh5Jv",
+   "groups": [
+    "EUyKXFwCDxtbK2LegwCY",
+    "SOJsqtMn0Iysmfv4tWuL",
+    "9OArdR78AiUSsgF8K4UC",
+    "x2QCi8bn25Yh3HtzAm6P",
+    "fmpirEJnatCXO36QOPaJ",
+    "YdVeutuV71gcgEz6DIuc"
+   ]
+  },
+  {
+   "id": "milk-shake",
+   "categoryId": "gelados",
+   "name": "Milk-shake",
+   "description": "Açaí natural ou o seu sabor de sorvete, batido com leite integral.",
+   "price": 0,
+   "available": true,
+   "image": "fotos/p-ZSJDjQtiq24cwYCvlY57",
+   "groups": [
+    "S8MpxDky7MW8RaiCEFJr",
+    "hx23nxIBFhXKFL7OGzkB",
+    "qLahGTQ0q2re12leqBoC"
+   ]
+  },
+  {
+   "id": "tigela-400-ml",
+   "categoryId": "mais-pedidos",
+   "name": "Tigela 400 ml",
+   "description": "Açaí natural com 2 complementos, 1 fruta e 1 creme. Leite condensado opcional.",
+   "price": 1899,
+   "originalPrice": 2199,
+   "available": true,
+   "image": "fotos/p-58URPmZzc6ggEpWgVxNY",
+   "groups": [
+    "v8L8GHWQBQnsHxKN18t5",
+    "VKG3cGPdBeJ4TKuUMuuO",
+    "lrqAuh2E45ZuPEtiQOts",
+    "dFR3K4dDIL6PPgPV5gtt",
+    "2A9TBImiuCquLsd1G6I8"
+   ]
+  },
+  {
+   "id": "tradicional-1-litro",
+   "categoryId": "mais-pedidos",
+   "name": "Tradicional 1 litro",
+   "description": "Açaí, leite em pó e leite condensado. Morango, banana e granola só na finalização.",
+   "notice": "Estamos sem morango, apenas banana",
+   "price": 3890,
+   "available": true,
+   "image": "fotos/p-71NF8Lb48fbaqY0K9GMf",
+   "groups": [
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "Udu5H22fb5qE0mcT3UFL",
+    "bN4Zlx372aGpGXuBxsnl",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ],
+   "serves": 3,
+   "topSeller": true
+  },
+  {
+   "id": "acai-na-garrafa-copia",
+   "categoryId": "promocoes",
+   "name": "Duas vitaminas de açaí de 300 ml",
+   "description": "Dois copos de açaí natural batido com leite em pó e uma fruta. Leite condensado opcional.",
+   "price": 1999,
+   "originalPrice": 3980,
+   "available": true,
+   "cutout": "fotos/recorte-vitamina-dupla.webp",
+   "groups": [
+    "SOJsqtMn0Iysmfv4tWuL",
+    "9OArdR78AiUSsgF8K4UC",
+    "x2QCi8bn25Yh3HtzAm6P",
+    "fmpirEJnatCXO36QOPaJ"
+   ],
+   "serves": 2,
+   "topSeller": true,
+   "art": "combo"
+  },
+  {
+   "id": "2-tradicional-700-ml-combo",
+   "categoryId": "promocoes",
+   "name": "Dois Tradicionais de 700 ml",
+   "description": "Açaí cremoso, leite em pó e leite condensado nas camadas. Granola, morango e banana na finalização.",
+   "notice": "Estamos sem morango, apenas banana",
+   "price": 4700,
+   "originalPrice": 5400,
+   "available": true,
+   "image": "fotos/p-c35GXR0AQ56lF5xOf61q",
+   "groups": [
+    "ZxaQHTBOxa4I3DyWBCkU"
+   ],
+   "serves": 2,
+   "art": "combo"
+  },
+  {
+   "id": "coca-cola-lata",
+   "categoryId": "bebidas",
+   "name": "Coca-Cola lata",
+   "price": 700,
+   "available": false,
+   "image": "fotos/p-TObZ1Rz0GPAVPxLXlBWb",
+   "groups": [],
+   "art": "bebida"
+  },
+  {
+   "id": "fanta-lata",
+   "categoryId": "bebidas",
+   "name": "Fanta lata",
+   "price": 700,
+   "available": false,
+   "image": "fotos/p-lT6yazchMSKoV1Ca68sa",
+   "groups": [],
+   "art": "bebida"
+  },
+  {
+   "id": "sprite-lata",
+   "categoryId": "bebidas",
+   "name": "Sprite lata",
+   "price": 700,
+   "available": false,
+   "image": "fotos/p-kS1f4771oVInqJsrW3Sb",
+   "groups": [],
+   "art": "bebida"
+  },
+  {
+   "id": "acai-denise",
+   "categoryId": "tentacoes",
+   "name": "Açaí Denise",
+   "description": "Açaí natural, leite condensado, leite em pó, creme de ninho, creme de morango, Sucrilhos e morango.",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-Xd7TcSxcplO5gRmjnzj9",
+   "groups": [
+    "eX0b9ogq1K2iXnoieAvV",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "moranguinho",
+   "categoryId": "tentacoes",
+   "name": "Moranguinho",
+   "description": "Açaí, creme de morango, calda de morango e morango.",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-hQykptgCUolZz11C4HmY",
+   "groups": [
+    "Ta9l2Xm2RvViYXKnyNpz",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "bis",
+   "categoryId": "tentacoes",
+   "name": "Bis",
+   "description": "Açaí, Creme de avelã, creme de Ninho, leite condensado e Bis.",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-61ho1h2F698FV5wepX4W",
+   "groups": [
+    "xq02TvWigRv4XD8DNJVW",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "acai-prestigio",
+   "categoryId": "tentacoes",
+   "name": "Açaí Prestígio",
+   "description": "Açaí, leite condensado, creme de Avelã e coco ralado.",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-gxLNoU6dnyJZCyos4YrY",
+   "groups": [
+    "6czAOmmAu0s7hawkxRav",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "zOebzbJtMhjFMjcgt0Ha"
+   ]
+  },
+  {
+   "id": "acai-nutella",
+   "categoryId": "tentacoes",
+   "name": "Açaí Nutella",
+   "description": "Açaí natural, leite condensado, granola, morango e nutella original (camadas repetidas)",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-dyzQ1gdAeKmSwJqUkZ5c",
+   "groups": [
+    "31xL3Key7ge3app0AK8o",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "delicia-de-morango",
+   "categoryId": "tentacoes",
+   "name": "Delícia de morango",
+   "description": "Açaí cremoso, leite condensado, leite em pó e Morango",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-pirRhgGkfKhtDFZIbPU0",
+   "groups": [
+    "nOlINm5TElAQ7waH3gG1",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "delicia-de-confete",
+   "categoryId": "tentacoes",
+   "name": "Delícia de confete",
+   "description": "Açaí cremoso, leite condensado, leite em pó e confete",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-Mdqb01kChMy1Opdhu4xc",
+   "groups": [
+    "fzp4YJLPYTFP4x71O97j",
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "5BsDx0yoNtOVH0tCKUGq",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ]
+  },
+  {
+   "id": "marmita-acai-com-frutasmedia",
+   "categoryId": "compartilhar",
+   "name": "Marmita de açaí com frutas, média",
+   "description": "Açaí natural, leite em pó, leite condensado, maçã, kiwi, banana, manga e uva verde.",
+   "price": 3499,
+   "originalPrice": 3899,
+   "available": false,
+   "image": "fotos/p-j4zZNdwc8pEkzUYL6ZgS",
+   "groups": [
+    "Vu3Yi3aMFX48iEpQHEZN"
+   ],
+   "serves": 2
+  },
+  {
+   "id": "kit-self-service",
+   "categoryId": "compartilhar",
+   "name": "Kit self-service",
+   "description": "Pote de 1 litro de açaí natural e seis potinhos de 140 ml para cada um montar o seu em casa.",
+   "price": 5490,
+   "originalPrice": 5990,
+   "available": false,
+   "image": "fotos/p-Jc7LVvmyD9iB70rmsrfK",
+   "groups": [
+    "GwRVo9dHsXc4vv9ZzCY7",
+    "hEPcEcgsm6hMa4CmATsa"
+   ],
+   "serves": 3
+  },
+  {
+   "id": "roleta-1-litro",
+   "categoryId": "compartilhar",
+   "name": "Roleta 1 litro",
+   "description": "Açaí ou sorvete com leite condensado, 5 acompanhamentos e cobertura opcional. Peso aproximado de 1,1 kg.",
+   "price": 5990,
+   "originalPrice": 6800,
+   "available": false,
+   "image": "fotos/p-MFD4x3XwhzoiLy96BBVV",
+   "groups": [
+    "DLqLu1Gc4gCc1g2mHXW4",
+    "6vNFd5et7HGGHnDUJtGH",
+    "ZGXR3UcLitZnRoXvBTaW",
+    "ir1G1SLWLiF2HsQesfE7",
+    "aKUasNspBA2BUAhFeLxt",
+    "acNkWdUypWtKVXH2DN5X",
+    "dglYZpTpt1bkz1iXGETi",
+    "qnvEmWJGl9MpwvvXVal6"
+   ],
+   "serves": 2
+  },
+  {
+   "id": "salada-de-fruta",
+   "categoryId": "mais-pedidos",
+   "name": "Salada de fruta",
+   "description": "Banana, maçã, morango, uva verde, uva roxa, kiwi e manga. Granola, mel e leite condensado opcionais.",
+   "price": 0,
+   "available": false,
+   "image": "fotos/p-jThq2Cv3zZQyAPf04qSD",
+   "groups": [
+    "SZaXKGIJ2GyXZ3k0E81o",
+    "QKE37gcAqwIhTG5tFrm6",
+    "Z1KHleLFnMd9S2ZOA4xQ",
+    "KRqsVN1zavWMQFXoqcNI",
+    "emj2484OlvGoeXlO7ybM",
+    "YVZDBT5kpZs8ZfFc0a6R"
+   ]
+  },
+  {
+   "id": "tradicional-familia-15-litros",
+   "categoryId": "mais-pedidos",
+   "name": "Tradicional Família 1,5 litro",
+   "description": "Quatro camadas de leite em pó e de leite condensado. Granola, morango e banana na finalização.",
+   "price": 4950,
+   "available": false,
+   "image": "fotos/p-kQnWNmzhXAiWESK5scOE",
+   "groups": [
+    "4IxADWLcpEKTxNnkEpUX",
+    "5wWZqtCL070XyGnD50aq",
+    "QT1eXiZytvEYY1BiUwba",
+    "bBE2aZZPHt1u0VlQFwkI",
+    "nH93luGWQz4VYOCoc1ej",
+    "bN4Zlx372aGpGXuBxsnl",
+    "YcU2Lh5yPbA8L4x68b5m"
+   ],
+   "serves": 4
+  }
+ ],
+ "groups": [
+  {
+   "id": "HjIQWHthhdTGn1TtzlwB",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "7215d499-e3b3-4f14-b2ce-527ef58e82a2",
+     "name": "300 ml",
+     "price": 1200,
+     "volumeMl": 300
+    },
+    {
+     "id": "c91c9b64-cf08-4002-9fc0-0552acf5fdc4",
+     "name": "400 ml",
+     "price": 1400,
+     "volumeMl": 400
+    },
+    {
+     "id": "4b1e37b1-0325-4d6e-8809-c15f6c796bf3",
+     "name": "500 ml",
+     "price": 1600,
+     "volumeMl": 500
+    },
+    {
+     "id": "3bf56c12-c507-431c-9908-74a242bfa461",
+     "name": "700 ml",
+     "price": 1900,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "WUZcz7quQHTv8z4B5Lii",
+   "name": "Sabor da massa",
+   "min": 1,
+   "max": 2,
+   "kind": "base",
+   "options": [
+    {
+     "id": "1fa472bd-2c03-4f3c-b693-25bf79f44e48",
+     "name": "Açaí natural",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "be6c8a96-507c-4b40-b5fa-7e2fb9b5af3f",
+     "name": "Açaí com Pistache",
+     "price": 150,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "96c6c4ad-9fa5-48cf-a67d-1937a61cfe10",
+     "name": "Açaí zero",
+     "price": 500
+    }
+   ]
+  },
+  {
+   "id": "dNgUNIwkZwRmlGfT9cVQ",
+   "name": "Frutas",
+   "min": 0,
+   "max": 4,
+   "kind": "fruta",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "96fc247f-fcf4-4129-96d1-4a94cfa59c0f",
+     "name": "Banana",
+     "price": 350,
+     "max": 4,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "776256b4-e5b6-4829-990d-4a0af28322c4",
+     "name": "Uva verde",
+     "price": 500,
+     "max": 4,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "2a72cf29-9ad9-4bdc-be4d-5be251129410",
+     "name": "Manga",
+     "price": 350,
+     "max": 4,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "e6e40df0-4e35-4762-98e1-40df19715c7c",
+     "name": "Morango",
+     "price": 600,
+     "max": 4,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "c7a213e4-b287-47c1-bd92-6ed1251a6584",
+     "name": "Maçã",
+     "price": 350,
+     "max": 4,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "9a34b0ef-91f3-4f89-9572-f6e7b3f8a9c2",
+     "name": "Kiwi",
+     "price": 600,
+     "max": 4,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "948f9011-6e10-4b74-b1bd-649c82d358ae",
+     "name": "Uva roxa",
+     "price": 400,
+     "max": 4,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "6KeUqnnF7LU2RgRX5tGU",
+   "name": "Cereais",
+   "min": 0,
+   "max": 4,
+   "kind": "cereal",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "c80c0df8-df52-410c-9035-9f15f260ce00",
+     "name": "Granola",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "4b0715aa-28f0-42a0-b872-bb1d56971ba8",
+     "name": "Sucrilhos",
+     "price": 350,
+     "max": 4,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "5f7d60ab-3a4c-4e59-a048-c038aa0113f8",
+     "name": "Amendoim triturado",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "4ca41078-f3ff-44fe-81c7-90bcb05bd4c0",
+     "name": "Choco Power Ball",
+     "price": 500,
+     "max": 4,
+     "image": "fotos/o-choco-power-ball.webp"
+    },
+    {
+     "id": "dc20918a-eadc-411b-a09d-b86d16fb9a1a",
+     "name": "Chocobool",
+     "price": 500,
+     "max": 4,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "b6cb00d1-8f55-48c5-9fe9-072ed9f71e16",
+     "name": "Gotas de cookies",
+     "price": 350,
+     "max": 4,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "b1ff1556-4ecb-4146-a256-8577153da559",
+     "name": "Nescobool cereal",
+     "price": 250,
+     "max": 4
+    },
+    {
+     "id": "b70a6914-66e0-4335-aef3-f450d3178cc2",
+     "name": "Cereal colorido",
+     "price": 250
+    }
+   ]
+  },
+  {
+   "id": "pcin1zaivMyDpzHsS7Gl",
+   "name": "Diversos",
+   "min": 0,
+   "max": 4,
+   "kind": "outro",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "53ee8ddf-3bb7-453c-8304-40526546d0e4",
+     "name": "Paçoca crocante",
+     "price": 250,
+     "max": 4,
+     "image": "fotos/o-pacoca-crocante.webp"
+    },
+    {
+     "id": "33f5ce3c-08e7-4039-a149-6ab2b41e40c1",
+     "name": "Leite em pó",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "7c68219f-4a70-4e60-b53f-895abc097168",
+     "name": "Paçoquinha triturada",
+     "price": 350,
+     "max": 4,
+     "image": "fotos/o-pacoquinha-triturada.webp"
+    },
+    {
+     "id": "e5663e52-43e6-4704-8dc2-1f598e501b0e",
+     "name": "Ovomaltine",
+     "price": 500,
+     "max": 4,
+     "image": "fotos/o-ovomaltine.webp"
+    },
+    {
+     "id": "d3653cb5-a21c-4702-bbf3-8e67f365ce0f",
+     "name": "Bolacha Negresco triturada",
+     "price": 500,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "Udu5H22fb5qE0mcT3UFL",
+   "name": "Cremes",
+   "min": 0,
+   "max": 10,
+   "kind": "creme",
+   "note": "Dividido em três camadas do copo.",
+   "options": [
+    {
+     "id": "e3014b26-e013-415f-a280-5050022d3396",
+     "name": "Creme de amendoim 70 g",
+     "price": 550,
+     "max": 5
+    },
+    {
+     "id": "cc699ab7-28d1-488f-ba55-b9ae4f59f3d3",
+     "name": "Creme de morango 70 g",
+     "price": 700,
+     "max": 5
+    },
+    {
+     "id": "6d687081-ac5b-4e36-8328-4a52d2275609",
+     "name": "Creme de Ninho 70 g",
+     "price": 700,
+     "max": 5
+    },
+    {
+     "id": "9e24efd6-c9d7-4cd3-9a1f-637a4bfa543e",
+     "name": "Creme de Avelã 70 g",
+     "price": 700,
+     "max": 5,
+     "available": false
+    },
+    {
+     "id": "116e2ebf-78e2-4760-8da5-decb7c07416d",
+     "name": "Creme bueno 70 g",
+     "price": 800,
+     "max": 10
+    },
+    {
+     "id": "7edeb2a5-ef78-4751-b9d9-41a741a525af",
+     "name": "Nutella Original 70 g",
+     "price": 1000,
+     "max": 5
+    },
+    {
+     "id": "1e2fabaf-5e5a-41b5-a518-6262ea9a057e",
+     "name": "Creme de Cocco Branco 70 g",
+     "price": 600,
+     "max": 10
+    },
+    {
+     "id": "c7eaaf7b-6b87-4e44-a107-2e4e59796ca1",
+     "name": "Geleia de Frutas vermelhas 70 g",
+     "price": 550,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "Rq1RDpadQtvDvZQTkjti",
+   "name": "Confetes e granulados",
+   "min": 0,
+   "max": 4,
+   "kind": "chocolate",
+   "note": "Dividido nas camadas do copo. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "caeb209a-ba02-4e56-91da-65be107af73e",
+     "name": "Granulado colorido",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "91d05fa3-e337-41c9-929f-13db0dc52fc7",
+     "name": "Granulado chocolate",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-granulado-chocolate.webp"
+    },
+    {
+     "id": "943d9922-5187-4166-8967-cf0a21935814",
+     "name": "Confete",
+     "price": 500,
+     "description": "Adicional apenas na finalização do copo",
+     "max": 4,
+     "available": false,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "10ceb1b7-17c4-4082-95a8-afa3f5fec31a",
+     "name": "Coco ralado",
+     "price": 350,
+     "max": 4,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "64ecb75a-b176-4be9-9fad-a0f7ecf20429",
+     "name": "Gotas de chocolate",
+     "price": 350,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "ytzDgdkaIuy7GaTc5VdT",
+   "name": "Caldas",
+   "min": 0,
+   "max": 4,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "f6f79c30-cf2a-4634-b5f4-b19cc1ba90d1",
+     "name": "Cobertura de chocolate",
+     "price": 300,
+     "max": 4,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "8d911ffe-1f9a-4fc5-bbdb-f3fec4e791bd",
+     "name": "Cobertura de morango",
+     "price": 250,
+     "max": 4,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "6e40039a-7ac7-4eae-b771-b7d8b8b6adb0",
+     "name": "Cobertura de caramelo",
+     "price": 150,
+     "max": 4,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "c78d65ae-672f-43ff-b6ef-767d82bccbac",
+     "name": "Cobertura de limão",
+     "price": 150,
+     "max": 4,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "79c607ee-151e-490d-afe3-9f444dbb844e",
+     "name": "Cobertura de Abacaxi",
+     "price": 150,
+     "max": 4,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "001d73ed-4bc3-4e9b-b113-8c29a7d90090",
+     "name": "Mel",
+     "price": 150,
+     "max": 4
+    },
+    {
+     "id": "2a64bdb7-6f1f-4b28-addc-35c8a07b4ab4",
+     "name": "Leite condensado",
+     "price": 300,
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "2A9TBImiuCquLsd1G6I8",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "2f40ec42-45ed-4cf6-a630-cf00838a9117",
+     "name": "Sem colher",
+     "price": 0
+    },
+    {
+     "id": "2ef3975d-5b66-4e65-b973-4ff68266dbe0",
+     "name": "Com Colher",
+     "price": 0
+    },
+    {
+     "id": "2686aaec-91f1-4fc6-b95b-966972c8ab8b",
+     "name": "Colher extra",
+     "price": 25
+    }
+   ]
+  },
+  {
+   "id": "FcbYtKFFUblsSSxeCsGA",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "note": "Escolha o sabor da sua massa e cada adicional",
+   "options": [
+    {
+     "id": "ec2f1df3-0ffe-4f9f-8f99-d80082daa913",
+     "name": "Marmita Pequena",
+     "price": 1900,
+     "available": false
+    },
+    {
+     "id": "032f61fa-3fe2-40c3-99fc-b35bd8e7ac8b",
+     "name": "Marmita Média",
+     "price": 2900
+    },
+    {
+     "id": "324cbb95-61d6-4e42-bbde-81eac78a8a25",
+     "name": "Marmita Grande",
+     "price": 3500
+    }
+   ]
+  },
+  {
+   "id": "pczNBdhyWvqVTBnnrA64",
+   "name": "Sabor da massa",
+   "min": 1,
+   "max": 4,
+   "kind": "base",
+   "options": [
+    {
+     "id": "ac2ac2c1-0bf2-4cde-8316-33f28802e2e1",
+     "name": "Açaí natural",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "8b47e93d-06b0-4a89-87de-d0ea176f6427",
+     "name": "Sorvete Morango",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "30112286-92a6-4386-bb4c-1baf70e58bcd",
+     "name": "Sorvete de Unicórnio",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "8b28a499-666a-4c16-9a30-5f20cbdc957f",
+     "name": "Sorvete grego",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-grego.webp"
+    },
+    {
+     "id": "0b4dc178-3702-4996-8d57-defd87f07dd6",
+     "name": "Sorvete de Ninho Trufado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-ninho-trufado.webp"
+    },
+    {
+     "id": "661087f4-8f51-4462-ad34-b873025b4688",
+     "name": "Açaí com Pistache",
+     "price": 150,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "356d8e29-7784-4b80-ac3a-25cd860115ca",
+     "name": "Sorvete de chocolate",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    },
+    {
+     "id": "c856a164-7051-43d3-b8ec-29d081a094d8",
+     "name": "Sorvete Grego com cereja",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "9d598da7-326b-4589-970a-614eb5e86470",
+     "name": "Sorvete de Pistache",
+     "price": 0,
+     "max": 2,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "bN4Zlx372aGpGXuBxsnl",
+   "name": "Cremes para potes de 1 e 1,5 litro",
+   "min": 0,
+   "max": 10,
+   "kind": "creme",
+   "note": "Porção de 120 g, em duas camadas do pote.",
+   "options": [
+    {
+     "id": "0be9a905-4693-4b3f-b5ff-e439c9ecd543",
+     "name": "Creme de Amendoim 120 g",
+     "price": 1000,
+     "max": 5
+    },
+    {
+     "id": "0e3bfe6c-ed3a-4cc8-9c70-77ea784a8bec",
+     "name": "Creme de avelã 120 g",
+     "price": 1300,
+     "max": 5,
+     "available": false
+    },
+    {
+     "id": "36774aa7-5872-4165-8513-0be5cbc5baa8",
+     "name": "Creme de Ninho 120 g",
+     "price": 1300,
+     "max": 5
+    },
+    {
+     "id": "8c8c26a2-0696-4097-bdc2-ad766489e43f",
+     "name": "Creme de Morango 120 g",
+     "price": 1300,
+     "max": 5
+    },
+    {
+     "id": "44cf5630-d654-422e-b57f-0940a28a0094",
+     "name": "Creme bueno 120 g",
+     "price": 1500,
+     "max": 10
+    },
+    {
+     "id": "b7a06660-6514-465a-9693-253ca5f76619",
+     "name": "Nutella Original 120 g",
+     "price": 1600,
+     "max": 5
+    },
+    {
+     "id": "d0577b9d-b071-46ec-883a-1cad8399c44b",
+     "name": "Creme de Cocco branco 120 g",
+     "price": 1200,
+     "max": 10
+    },
+    {
+     "id": "3268befc-5f86-4970-9523-701307ed1662",
+     "name": "Geleia de frutas vermelhas 120 g",
+     "price": 1000,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "SWveMhI2iKDFi9Uj1pdr",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "4463df86-fd0b-4ec1-a609-00968afad1e9",
+     "name": "300 ml",
+     "price": 1400,
+     "volumeMl": 300
+    },
+    {
+     "id": "ad76dab6-8181-49c4-a524-9965409b9e7a",
+     "name": "400 ml",
+     "price": 1600,
+     "volumeMl": 400
+    },
+    {
+     "id": "324bf7e9-7769-4b26-a868-542029eb288c",
+     "name": "500 ml",
+     "price": 1800,
+     "volumeMl": 500
+    },
+    {
+     "id": "3b3176e9-e572-4ac2-89b5-8ed3173aaea9",
+     "name": "700 ml",
+     "price": 2200,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "LsNuAGcet1fLEVFgrP8v",
+   "name": "Sabor da massa",
+   "min": 2,
+   "max": 2,
+   "kind": "base",
+   "options": [
+    {
+     "id": "a29a8f02-a3d4-47a3-b656-8cc85da976ef",
+     "name": "Açaí natural",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "775009b5-7cf5-4bbc-afd3-5fde462b4d1c",
+     "name": "Sorvete iogurte grego",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-iogurte-grego.webp"
+    },
+    {
+     "id": "04d83780-cca4-4247-a52e-8db2d0958115",
+     "name": "Sorvete de Morango",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "5c17f6ab-da10-40ac-81d6-c82b3ae22ca4",
+     "name": "Sorvete de ninho Trufado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-ninho-trufado.webp"
+    },
+    {
+     "id": "b574adec-86b7-420d-bc79-02f46503cede",
+     "name": "Sorvete de Flocos",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "1ca8758c-c27d-45f6-a832-047625df1d88",
+     "name": "Sorvete de Iogurte com cereja (amarena)",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "84fca48e-f3b2-47c0-950f-be3e781c7cb8",
+     "name": "Sorvete de Chocolate",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    },
+    {
+     "id": "bfd07eee-5308-4709-940e-9bc4c86cb0a2",
+     "name": "Sorvete de Unicórnio",
+     "price": 0,
+     "max": 2,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "VjKzCDtl5dz0LDMvgsos",
+   "name": "Escolha 2 sabores de massa",
+   "min": 2,
+   "max": 2,
+   "kind": "base",
+   "options": [
+    {
+     "id": "b4a450c6-f214-46fb-9b52-b23f543e65d5",
+     "name": "Açaí natural",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "719991c8-7883-445a-b716-35d97560197b",
+     "name": "Açaí com Pistache",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "c169ff90-dd4c-4390-acad-63e3d4217737",
+     "name": "Sorvete de morango",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "12f1fdb4-46cd-4e12-ad7a-168e74c2d681",
+     "name": "Sorvete de chocolate",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    },
+    {
+     "id": "437a17a2-cefd-4b35-8451-77edb3d904db",
+     "name": "Sorvete de Iogurte grego",
+     "price": 100,
+     "max": 2,
+     "image": "fotos/o-sorvete-iogurte-grego.webp"
+    },
+    {
+     "id": "b7c87913-c896-47d4-b4bd-e5a5072b4cb3",
+     "name": "Sorvete Ninho Trufado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-ninho-trufado.webp"
+    },
+    {
+     "id": "98149142-e4f6-4daa-8701-32c12382dc7f",
+     "name": "Sorvete de Iogurte com cereja",
+     "price": 100,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "fc2ef048-c1a1-42e2-87b7-791fa239b6a5",
+     "name": "Sorvete de Unicórnio",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "fbbff093-0d93-43ea-b4cf-0fce9ab27afd",
+     "name": "Sorvete de Pistache",
+     "price": 100,
+     "max": 2,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "xlPCJKjftf1kJXct7vFn",
+   "name": "Leite condensado",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "0b359a3b-e4a7-483c-ac60-96a5f4a0aa5d",
+     "name": "Sem leite condensado",
+     "price": 0
+    },
+    {
+     "id": "0204fb55-938b-4266-a90f-a73535ff2126",
+     "name": "Com leite condensado",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "JJryxaass0CrPuf9OXBz",
+   "name": "Cobertura",
+   "min": 1,
+   "max": 1,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "3a73aae3-59d0-4d27-b18e-e090a9e9822a",
+     "name": "Cobertura de Chocolate",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "fb6839c7-644a-4de5-b429-673b296ac6ef",
+     "name": "Cobertura de Morango",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "7814933f-bbf2-409a-a119-ca2ebef844ab",
+     "name": "Cobertura de Limão",
+     "price": 0,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "890f3c0b-dd41-4f19-b694-4f668ffa1570",
+     "name": "Cobertura de Caramelo",
+     "price": 0,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "6db71db6-344e-4290-828f-970b9082cd14",
+     "name": "Cobertura de Abacaxi",
+     "price": 0,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "f58f74ae-761d-440f-82ba-bed9f66543b6",
+     "name": "NÃO, Sem calda",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "krYa593i2tFpKQqXPPed",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "742fd67c-af37-41fa-84f9-48d3b24c4792",
+     "name": "Banana",
+     "price": 0,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "602fff09-4082-4684-959e-9dece07fe3e9",
+     "name": "Maçã",
+     "price": 0,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "3b9e9a8c-eed3-428f-b9d7-a7147369f733",
+     "name": "Uva verde",
+     "price": 0,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "3bb41c43-215c-4672-98c8-04c95cd20da5",
+     "name": "Manga",
+     "price": 0,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "08057438-47e2-4845-8a76-fe3e3180697b",
+     "name": "Kiwi",
+     "price": 200,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "4b2eb236-6775-46f2-894e-81aa3c467a67",
+     "name": "Uva Roxa",
+     "price": 0,
+     "available": false
+    },
+    {
+     "id": "fb9d68ed-e90d-4c00-8a32-7caebbee6953",
+     "name": "Morango",
+     "price": 200,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "d2a3aa05-0fcf-4654-97c2-ae7d107e6269",
+     "name": "NÃO, Sem fruta",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "v8L8GHWQBQnsHxKN18t5",
+   "name": "Acompanhamentos",
+   "min": 2,
+   "max": 2,
+   "options": [
+    {
+     "id": "97755eec-b30f-40c3-83e5-09c91e666c18",
+     "name": "Leite em pó",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "23286a38-507f-4515-8c76-f7ab120b59e5",
+     "name": "Granola",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "c9ec87d0-2b84-438a-8433-c3437baf3774",
+     "name": "Chocobool",
+     "price": 200,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "cf110c0e-c9eb-4f2c-9c8c-3db13255e0f2",
+     "name": "Amendoim triturado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "1c550c25-b722-48f3-85f7-5be970967ec3",
+     "name": "Paçoca triturada",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-pacoca-triturada.webp"
+    },
+    {
+     "id": "891fe013-67e3-4203-8e26-d9bae6a90896",
+     "name": "Paçoca crocante",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-pacoca-crocante.webp"
+    },
+    {
+     "id": "80ea911b-afb2-47fb-8f22-7173ccb54b7d",
+     "name": "Granulado colorido",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "34654902-95ed-496a-ada6-6a6888f42376",
+     "name": "Gotas de cookies",
+     "price": 0,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "af327a61-5744-44de-80bc-599b582c7b53",
+     "name": "Confete",
+     "price": 200,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "582807f7-118d-42c2-8047-83da28e4f0e1",
+     "name": "Gotas de chocolate",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "41dd8185-04c3-4ace-9425-1f4ae313c424",
+     "name": "Nescobool cereal",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "9445ebe4-565b-4054-8de3-05e6fec4a208",
+     "name": "Coco ralado",
+     "price": 0,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "cfb3983d-e23b-467a-bb80-94e959d561d4",
+     "name": "Sucrilhos",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "5595c6de-3b83-4acf-b66d-0efad825ce5f",
+     "name": "Choco Power Ball",
+     "price": 200,
+     "max": 2,
+     "image": "fotos/o-choco-power-ball.webp"
+    },
+    {
+     "id": "37dab188-9fdb-4d33-a605-be8e7735251b",
+     "name": "Cereal colorido",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "5797b44a-942a-4bd8-a28b-ab3ee2c80401",
+     "name": "Granulado chocolate",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-granulado-chocolate.webp"
+    }
+   ]
+  },
+  {
+   "id": "ZxaQHTBOxa4I3DyWBCkU",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "fe011e6e-bd6d-4a2d-b522-e453e567ecf2",
+     "name": "Sem colher",
+     "price": 0
+    },
+    {
+     "id": "22fd8bbf-9d38-42b2-9d6d-77a5021cb589",
+     "name": "Com colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "pvo1mFqWYXYneQoYC3LE",
+   "name": "Frutas",
+   "min": 1,
+   "max": 2,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "6bc741a2-9d7c-45e1-b1b4-f151fb93f324",
+     "name": "Banana",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "4f95e904-8bc7-490d-95c9-d2aac47938bb",
+     "name": "Uva verde",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "23f473cc-616a-4fbc-8e16-eab1b0f252ec",
+     "name": "Maçã",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "1c6fde65-cc3f-4a96-8d29-e746a8714952",
+     "name": "Manga",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "b937e800-4d4e-4b47-832f-0b6cdd6fd225",
+     "name": "Morango",
+     "price": 200,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "675c4661-38eb-4ea7-861c-dc3a0f0635d5",
+     "name": "Kiwi",
+     "price": 200,
+     "max": 2,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "3b2bb276-d4eb-4aaf-b6e5-6e1a829e1585",
+     "name": "NÃO, sem frutas",
+     "price": 0,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "v6TkyRuSsk0xT0PhW9KE",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "9437442f-fad9-4a28-96dc-372e679dcd30",
+     "name": "300 ml",
+     "price": 2300,
+     "volumeMl": 300
+    },
+    {
+     "id": "24198185-4add-4a04-a5d1-e1b8197362f7",
+     "name": "400 ml",
+     "price": 2600,
+     "volumeMl": 400
+    },
+    {
+     "id": "5e7ab370-ea66-4a78-adf3-1dadaf830ec1",
+     "name": "500 ml",
+     "price": 2800,
+     "volumeMl": 500
+    },
+    {
+     "id": "8780ebae-2408-4905-88b1-170db9d786af",
+     "name": "700 ml",
+     "price": 3200,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "4IxADWLcpEKTxNnkEpUX",
+   "name": "Frutas",
+   "min": 0,
+   "max": 10,
+   "kind": "fruta",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, uma camada. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "fb80f438-f39d-44f8-a852-13857a97656a",
+     "name": "Banana",
+     "price": 350,
+     "max": 3,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "c00a43ca-eca6-45be-8492-68940f553697",
+     "name": "Uva verde",
+     "price": 450,
+     "max": 3,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "7e7dbb62-b6da-444f-b37b-41645a658619",
+     "name": "Morango",
+     "price": 600,
+     "max": 3,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "06a04315-b6bc-4c0f-b69a-a0dc93c085fe",
+     "name": "Manga",
+     "price": 350,
+     "max": 3,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "5dc7a5db-bfd2-4dc7-930a-507d07e781ad",
+     "name": "Maçã",
+     "price": 350,
+     "max": 10,
+     "image": "fotos/o-maca.webp"
+    }
+   ]
+  },
+  {
+   "id": "5wWZqtCL070XyGnD50aq",
+   "name": "Cereais",
+   "min": 0,
+   "max": 10,
+   "kind": "cereal",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "9c559787-921f-4290-81ec-277e40109d59",
+     "name": "Granola",
+     "price": 300,
+     "max": 10,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "287073a6-a521-44df-9928-d9030a559a3a",
+     "name": "Sucrilhos",
+     "price": 250,
+     "max": 10,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "6d4a9500-d971-4fe3-b4e0-a26ad8139117",
+     "name": "Choco Power Ball",
+     "price": 500,
+     "max": 10,
+     "image": "fotos/o-choco-power-ball.webp"
+    },
+    {
+     "id": "eb4180ed-c0e4-45a7-aebb-e9444de92da0",
+     "name": "Chocobool",
+     "price": 500,
+     "max": 10,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "7c8086d0-decd-4c04-9ec0-8b8c413a4a45",
+     "name": "Amendoim triturado",
+     "price": 300,
+     "max": 10,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "c427ff83-d6da-4f42-8b8a-b0083902de94",
+     "name": "Gotas de cookies",
+     "price": 300,
+     "max": 10,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "4fa80c20-323c-43e8-97e4-64c32c1f6984",
+     "name": "Nescobool cereal",
+     "price": 250,
+     "max": 10
+    },
+    {
+     "id": "21d37771-61a7-4e1f-a43d-d5d8fd67a5bb",
+     "name": "Cereal colorido",
+     "price": 300,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "QT1eXiZytvEYY1BiUwba",
+   "name": "Diversos",
+   "min": 0,
+   "max": 5,
+   "kind": "outro",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "8b34aa4e-4f27-47e5-9d8b-b6efa0a18c6b",
+     "name": "Leite em pó",
+     "price": 250,
+     "max": 3,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "b868df16-d3eb-4b63-8980-8289a5191a5d",
+     "name": "Paçoca crocante",
+     "price": 250,
+     "max": 3,
+     "image": "fotos/o-pacoca-crocante.webp"
+    },
+    {
+     "id": "7ee15845-bca2-4160-89fe-809ecf14c973",
+     "name": "Paçoquita triturada",
+     "price": 350,
+     "max": 3,
+     "image": "fotos/o-pacoquita-triturada.webp"
+    },
+    {
+     "id": "2b69b94b-7268-4169-9311-ba5aef13264a",
+     "name": "Ovomaltine",
+     "price": 500,
+     "max": 4,
+     "image": "fotos/o-ovomaltine.webp"
+    }
+   ]
+  },
+  {
+   "id": "5BsDx0yoNtOVH0tCKUGq",
+   "name": "Cremes",
+   "min": 0,
+   "max": 10,
+   "kind": "creme",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "5efb1851-97b6-4a40-9c37-bbc859fb1389",
+     "name": "Creme de Amendoim 70 g",
+     "price": 550,
+     "max": 10
+    },
+    {
+     "id": "970a3674-2876-4779-a6e1-224b2ad8ac63",
+     "name": "Creme de Ninho 70 g",
+     "price": 700,
+     "max": 10
+    },
+    {
+     "id": "e0cf6c13-7f91-4560-8bd2-5164a3c2d8c4",
+     "name": "Creme de Avelã 70 g",
+     "price": 700,
+     "max": 10,
+     "available": false
+    },
+    {
+     "id": "bbebf560-0566-48e6-90f2-35d1f0810cec",
+     "name": "Creme de Morango 70 g",
+     "price": 700,
+     "max": 10
+    },
+    {
+     "id": "3d1faae1-9770-45da-ba0a-10aec7a54d4f",
+     "name": "Creme Bueno 70 g",
+     "price": 800,
+     "description": "Dividido nas três camadas do copo.",
+     "max": 10
+    },
+    {
+     "id": "94076904-706a-4336-95b6-e8d3ab0fe0d8",
+     "name": "Nutella original 70 g",
+     "price": 1000,
+     "description": "Laterais do copo ou pote",
+     "max": 10
+    },
+    {
+     "id": "f4a414cc-fa51-4498-9090-b6bbdc5205a5",
+     "name": "Creme de cocco branco",
+     "price": 550
+    }
+   ]
+  },
+  {
+   "id": "bBE2aZZPHt1u0VlQFwkI",
+   "name": "Confetes e granulados",
+   "min": 0,
+   "max": 10,
+   "kind": "chocolate",
+   "note": "No copo, dividido em três camadas. No pote de 1 ou 1,5 litro, duas. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "4cdb146a-2c39-43f8-81cd-d0185d44d464",
+     "name": "Granulado chocolate",
+     "price": 300,
+     "max": 10,
+     "image": "fotos/o-granulado-chocolate.webp"
+    },
+    {
+     "id": "29f95726-8bf2-4dfa-8d36-c3098b4f403d",
+     "name": "Granulado colorido",
+     "price": 300,
+     "max": 10,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "a483321b-46a1-4a8d-9a7f-d4f3cd814f68",
+     "name": "Confetes Colorido",
+     "price": 500,
+     "max": 10
+    },
+    {
+     "id": "9b34d3ba-2150-49f5-818e-30da8fc54ad2",
+     "name": "Coco ralado",
+     "price": 350,
+     "max": 10,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "3ae0e5c6-beb1-49aa-bbe2-fe4552164d48",
+     "name": "Goma",
+     "price": 350,
+     "max": 10
+    },
+    {
+     "id": "ce690026-2a36-4ae7-99ab-181e0f570a58",
+     "name": "Gotas de chocolate",
+     "price": 350,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "nH93luGWQz4VYOCoc1ej",
+   "name": "Caldas",
+   "min": 0,
+   "max": 10,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "d8ec09d3-662a-4e42-8dde-3197917c7c97",
+     "name": "Cobertura de chocolate",
+     "price": 250,
+     "max": 10,
+     "available": false,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "bb5d1d3f-fa0d-4c75-bd11-d061bac0c1b5",
+     "name": "Cobertura de morango",
+     "price": 250,
+     "max": 10,
+     "available": false,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "695c9308-c28e-4035-b48d-934817ae62c3",
+     "name": "Cobertura de caramelo",
+     "price": 150,
+     "max": 10,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "300483f6-fab9-493e-a84a-c1d9cfb4ba0a",
+     "name": "Cobertura de Abacaxi",
+     "price": 150,
+     "max": 10,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "6bdc4a64-70bc-48e3-8a00-b4eee9392798",
+     "name": "Cobertura de limão",
+     "price": 150,
+     "max": 10,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "0f53dc16-2dda-4b4d-af81-eb143dc445fe",
+     "name": "Mel",
+     "price": 150,
+     "max": 10
+    },
+    {
+     "id": "9444350e-3331-4ccc-967c-7426ae01698b",
+     "name": "Leite condensado",
+     "price": 300,
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "YcU2Lh5yPbA8L4x68b5m",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "d64fbb8f-d8cd-4184-8053-470673e4df05",
+     "name": "Com Colher",
+     "price": 0
+    },
+    {
+     "id": "b3f90212-ff44-45e0-b32b-ad12a05c7573",
+     "name": "Sem colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "F9HqSequwqL9nK6lnQxh",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "05c36a00-0b2e-44e0-8b63-889557c4afaf",
+     "name": "300 ml",
+     "price": 2500,
+     "volumeMl": 300
+    },
+    {
+     "id": "5f30dafc-90b7-4833-8301-04d5e12cf76e",
+     "name": "400 ml",
+     "price": 2800,
+     "volumeMl": 400
+    },
+    {
+     "id": "4b99b5b6-f50f-4a73-8ffe-2e1c5124c46b",
+     "name": "500 ml",
+     "price": 3100,
+     "volumeMl": 500
+    },
+    {
+     "id": "3ce75989-0607-47ca-91f4-0d0b63fbc386",
+     "name": "700 ml",
+     "price": 3500,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "f0wnnGSBz9n7rvPvogjL",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "384bc95f-d971-4a0a-bfd0-db5d09a8e690",
+     "name": "300 ml",
+     "price": 2200,
+     "volumeMl": 300
+    },
+    {
+     "id": "5567a1d5-1e15-4773-ace6-519cc65a80a4",
+     "name": "400 ml",
+     "price": 2400,
+     "volumeMl": 400
+    },
+    {
+     "id": "76e2d98f-5afc-4719-bf55-dd16efd5570e",
+     "name": "500 ml",
+     "price": 2600,
+     "volumeMl": 500
+    },
+    {
+     "id": "9813b11d-8d6b-444e-930c-aea6612a6dd8",
+     "name": "700 ml",
+     "price": 2900,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "6czAOmmAu0s7hawkxRav",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "4a5edccb-86f2-497c-8d2e-a2d9980359a0",
+     "name": "300 ml",
+     "price": 2400,
+     "volumeMl": 300
+    },
+    {
+     "id": "a7d4a947-aea7-4106-a3fa-05355c9446ac",
+     "name": "400 ml",
+     "price": 2700,
+     "volumeMl": 400
+    },
+    {
+     "id": "92dda7a0-4a49-40a1-be49-e091c32e76bd",
+     "name": "500 ml",
+     "price": 3000,
+     "volumeMl": 500
+    },
+    {
+     "id": "b27c587e-c971-4b31-a9e4-0eb42031326c",
+     "name": "700 ml",
+     "price": 3300,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "suvOtbxy1Njodem0gk6a",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "80a6f925-c6da-44e8-b814-32d29038c9bc",
+     "name": "Com Colher",
+     "price": 0
+    },
+    {
+     "id": "1af6c3b5-bfcc-471e-94ae-124af115b84b",
+     "name": "Sem colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "j18UBrGBwrF488g9YmNg",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "b0d2380e-3aa3-468d-9b54-54bb0be87b12",
+     "name": "300 ml",
+     "price": 2400,
+     "volumeMl": 300
+    },
+    {
+     "id": "f79e1293-20e0-4af8-9e80-88ced799f095",
+     "name": "400 ml",
+     "price": 2700,
+     "volumeMl": 400
+    },
+    {
+     "id": "9f144326-4471-4bf4-b6a2-b79a2395774c",
+     "name": "500 ml",
+     "price": 3000,
+     "volumeMl": 500
+    },
+    {
+     "id": "ae7cedcb-fa45-492f-a78c-d7c4b44c3aed",
+     "name": "700 ml",
+     "price": 3300,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "VKG3cGPdBeJ4TKuUMuuO",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "59b7d736-bf94-4c7c-aeea-afbe8bd03e39",
+     "name": "Banana",
+     "price": 0,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "9d9232cc-3683-4e9a-83d1-a143db1f9aea",
+     "name": "Maçã",
+     "price": 0,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "2e53ffed-0a4f-4df9-b0de-342b279ce0ad",
+     "name": "Uva verde",
+     "price": 0,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "5a6a5ba2-0929-4366-9b8d-0b5fe3454377",
+     "name": "Morango",
+     "price": 200,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "0ff2835c-f718-4ae0-8534-886113e4f16b",
+     "name": "Manga",
+     "price": 0,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "5cdd6875-05ef-45ec-a34b-117f8463dedf",
+     "name": "Uva roxa",
+     "price": 0,
+     "available": false
+    },
+    {
+     "id": "e8f9a930-cf3d-4b00-a5e0-9bc15f9a86cc",
+     "name": "Kiwi",
+     "price": 200,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "e2c5d028-b8ed-4216-84f3-898da65d9bac",
+     "name": "Sem fruta",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "xxErkgzlxUgdDDCqVZ3s",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "4d6c6f42-4157-4772-8612-f802321b02be",
+     "name": "300 ml",
+     "price": 2400,
+     "volumeMl": 300
+    },
+    {
+     "id": "3ac81449-31be-4953-9c86-058a05124b36",
+     "name": "400 ml",
+     "price": 2700,
+     "volumeMl": 400
+    },
+    {
+     "id": "c7df3220-fc88-4876-a83a-e4d812bccc73",
+     "name": "500 ml",
+     "price": 3000,
+     "volumeMl": 500
+    },
+    {
+     "id": "0f3c2458-6ab9-40b7-a649-f93214fd4e9c",
+     "name": "700 ml",
+     "price": 3300,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "lM8cIg0HEeHuQ0J2vuJw",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "e532ffed-1222-45a9-81f8-514e3c748f5e",
+     "name": "300 ml",
+     "price": 1950,
+     "volumeMl": 300
+    },
+    {
+     "id": "da9ea90a-dab2-4d38-a9c8-89957a13b672",
+     "name": "400 ml",
+     "price": 2150,
+     "volumeMl": 400
+    },
+    {
+     "id": "71f6a97d-d7d7-496c-8d9d-7880894e33db",
+     "name": "500 ml",
+     "price": 2350,
+     "volumeMl": 500
+    },
+    {
+     "id": "37afa5a6-4fec-49fa-a4d5-fbbc7e9ff6e7",
+     "name": "700 ml",
+     "price": 2650,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "zOebzbJtMhjFMjcgt0Ha",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "74b1229e-06b2-4353-9993-27dd8b49104d",
+     "name": "Sem colher",
+     "price": 0
+    },
+    {
+     "id": "40a217c9-0965-4b88-9883-773ef660680c",
+     "name": "Com colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "7dc9vEV3OQXL12oLyJoy",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "9ee0d9cc-6af6-4450-96a5-af272b9183bf",
+     "name": "300 ml",
+     "price": 1650,
+     "volumeMl": 300
+    },
+    {
+     "id": "570fec13-a432-4b06-921f-dcca0c7dd798",
+     "name": "400 ml",
+     "price": 2100,
+     "volumeMl": 400
+    },
+    {
+     "id": "5412f7c0-721e-427e-9c58-327cf019a0e6",
+     "name": "500 ml",
+     "price": 2300,
+     "volumeMl": 500
+    },
+    {
+     "id": "44949583-828b-40e9-a4ef-012759ff3ba9",
+     "name": "700 ml",
+     "price": 2700,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "PiaIL1C9P0JlwJEGEFeU",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "8cc0b7f5-8783-4ee3-9617-2f01d4223043",
+     "name": "300 ml",
+     "price": 2850,
+     "volumeMl": 300
+    },
+    {
+     "id": "d569cffa-1171-4421-86e2-3697f86965d7",
+     "name": "400 ml",
+     "price": 3050,
+     "volumeMl": 400
+    },
+    {
+     "id": "cf2b7c20-a0db-40ee-af7b-4c6feaa2080c",
+     "name": "500 ml",
+     "price": 3450,
+     "volumeMl": 500
+    },
+    {
+     "id": "ae18064b-21fd-49f5-97f5-a4cc1d5db39e",
+     "name": "700 ml",
+     "price": 3850,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "EdC9bEcVHukNmYtpd3bS",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "692b19bb-4bae-4fb7-8825-f82b18e37b5a",
+     "name": "Morango",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "61b270f5-03ad-4c42-a234-06c29fbae66f",
+     "name": "Banana",
+     "price": 0,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "04e04248-fa35-4b22-a6f2-cd46d358aa1f",
+     "name": "Uva verde",
+     "price": 0,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "f91fde87-8b31-4848-81fe-a1d76ba6a7f0",
+     "name": "Kiwi",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "4be012b5-bfb7-4d96-ace0-5ea916436038",
+     "name": "Sem fruta",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "LWyMCPD9Jzvs8Tcvv4VX",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "4264d73f-e9cf-47ab-8e73-a097661835ce",
+     "name": "300 ml",
+     "price": 1550,
+     "volumeMl": 300
+    },
+    {
+     "id": "8d7fd526-78a4-4e5d-921d-38b7dd9e5ee5",
+     "name": "400 ml",
+     "price": 1850,
+     "volumeMl": 400
+    },
+    {
+     "id": "e09ba835-2c65-4468-9d9c-9cde8b25dc4b",
+     "name": "500 ml",
+     "price": 2150,
+     "volumeMl": 500
+    },
+    {
+     "id": "365462e2-130d-475d-9e64-76be2cd137ae",
+     "name": "700 ml",
+     "price": 2450,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "fjEaZ4KvfsxWqXFwhF6M",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "fe5b47ff-c3a0-4865-ba1d-5a62e17742ec",
+     "name": "300 ml",
+     "price": 2300,
+     "volumeMl": 300
+    },
+    {
+     "id": "89beedac-114a-4173-9eb8-9b1ba04745f1",
+     "name": "400 ml",
+     "price": 2600,
+     "volumeMl": 400
+    },
+    {
+     "id": "cae23fd6-daca-4e88-a91c-8374023fd587",
+     "name": "500 ml",
+     "price": 2800,
+     "volumeMl": 500
+    },
+    {
+     "id": "0cc0fdca-63ca-44ae-ac3e-fc75a8b19256",
+     "name": "700 ml",
+     "price": 3200,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "D9JS0pNq4KibEn49vBff",
+   "name": "Frutas, uma por copo",
+   "min": 2,
+   "max": 2,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "c90311cc-67c1-45b3-aeaa-45b346007079",
+     "name": "Morango",
+     "price": 200,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "3dc4a1d8-ff08-4c27-b344-fc44701e7678",
+     "name": "Kiwi",
+     "price": 200,
+     "max": 2,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "f06962c6-e001-431f-a14f-602898d62a35",
+     "name": "Manga",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "03acfe5b-463e-4e4e-bef0-1440f368b217",
+     "name": "Banana",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "63dd1dc5-94af-44f8-bb96-988e4b784c99",
+     "name": "Uva verde",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "b2eefa57-de29-45eb-9d37-d1781742c167",
+     "name": "Maçã",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "3999ec78-7e93-4a75-b2c5-d50dd602c1f1",
+     "name": "1 copo sem fruta",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "c0ed0cd1-04a4-4d9f-bef1-70863a0bb74c",
+     "name": "2 copos sem frutas",
+     "price": 0,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "hK8X6KTBbu3PcElpDn4T",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "c4c94797-fb47-440e-8e6d-1729195bdea2",
+     "name": "Marmita pequena",
+     "price": 0,
+     "available": false
+    },
+    {
+     "id": "0f583163-f182-46dd-b008-72ffafcae24f",
+     "name": "Marmita média",
+     "price": 3499,
+     "description": "De R$ 39,99 por R$ 34,99"
+    },
+    {
+     "id": "e13b7f3c-f7f2-4396-b7ea-b1a32f2969d3",
+     "name": "Marmita grande",
+     "price": 3999,
+     "description": "De R$ 49,99 por R$ 39,99"
+    }
+   ]
+  },
+  {
+   "id": "qoP9JkqONJFZZDIMMScl",
+   "name": "Sabor da massa",
+   "min": 2,
+   "max": 2,
+   "kind": "base",
+   "options": [
+    {
+     "id": "05a45893-837e-4646-8b4e-385788cc3be5",
+     "name": "Açaí Natural",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "75ead0a2-19c8-492e-8099-0416369ee036",
+     "name": "Sorvete de Pistache",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "65a7bdaa-6574-445a-80de-8f056a329f6a",
+     "name": "Iogurte grego",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "072540fb-32c3-48c8-8b86-f8eca8a9996d",
+     "name": "Sorvete de Morango",
+     "price": 0,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "d3a8e38b-18fe-449c-8d7f-db24c87e83db",
+     "name": "Sorvete de chocolate",
+     "price": 0,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    }
+   ]
+  },
+  {
+   "id": "GbbYkBWWAiCl2cWsIaxV",
+   "name": "Cereais",
+   "min": 2,
+   "max": 2,
+   "kind": "cereal",
+   "options": [
+    {
+     "id": "801b5d1c-9705-41dc-8f57-d9a4af21f091",
+     "name": "Chocobool",
+     "price": 200,
+     "max": 2,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "539798b5-fbfe-4426-93ad-3ab93ebb7449",
+     "name": "Choco Power Ball",
+     "price": 200,
+     "max": 2,
+     "image": "fotos/o-choco-power-ball.webp"
+    },
+    {
+     "id": "c17c0ed5-a440-4973-8e73-b3d7769975d1",
+     "name": "Granola",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "cfe7b63b-0948-4054-a1e6-872834152678",
+     "name": "Sucrilhos",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "14dc1241-123f-4167-86c1-d1df15efab45",
+     "name": "Amendoim triturado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "006231ce-0c8f-4c34-b84d-6ee9c396a551",
+     "name": "Gotas de cookies",
+     "price": 0,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "f2ffc7f7-7dd9-4677-8f8c-b93322d28d68",
+     "name": "Nescobool cereal",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "f70e3fd4-71bb-46d4-8025-bb43478fc7e0",
+     "name": "Cereal colorido",
+     "price": 0,
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "29sK31Q6GJaFmHQuA5rB",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "e96c6494-5a8e-42da-ade7-9b0b796c7f9c",
+     "name": "Morango",
+     "price": 150,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "985577cf-db7b-45a9-a8ab-b8dfb080a10d",
+     "name": "Banana",
+     "price": 0,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "50ebd8cb-852d-4aa1-b149-22b025eff29b",
+     "name": "Manga",
+     "price": 0,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "b55768f8-8915-4a6b-8885-fab18878d6f0",
+     "name": "Uva verde",
+     "price": 0,
+     "image": "fotos/o-uva-verde.webp"
+    }
+   ]
+  },
+  {
+   "id": "jBwN4R1RwmGTqjysYSHM",
+   "name": "Diversos",
+   "min": 1,
+   "max": 1,
+   "kind": "outro",
+   "options": [
+    {
+     "id": "c6f67cde-27ee-4feb-a98a-d92fe4320a77",
+     "name": "Paçoca triturada",
+     "price": 0,
+     "image": "fotos/o-pacoca-triturada.webp"
+    },
+    {
+     "id": "b477c6f0-af99-4682-97b4-b7396e72c450",
+     "name": "Leite em pó",
+     "price": 0,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "d5d91c9a-c3b9-4b7e-897a-6aed8d7c4d9e",
+     "name": "Paçoca crocante",
+     "price": 0,
+     "image": "fotos/o-pacoca-crocante.webp"
+    },
+    {
+     "id": "b4c710bd-66a4-44b3-8eb1-d1418524fccd",
+     "name": "Ovomaltine",
+     "price": 200,
+     "available": false,
+     "image": "fotos/o-ovomaltine.webp"
+    }
+   ]
+  },
+  {
+   "id": "zB0UcqpmwqMxzdKzjsH4",
+   "name": "Cremes",
+   "min": 1,
+   "max": 1,
+   "kind": "creme",
+   "options": [
+    {
+     "id": "3933835c-714c-4a0d-bbc8-5748629af6fb",
+     "name": "Creme de ninho",
+     "price": 0
+    },
+    {
+     "id": "aa55ba64-3059-42dd-9adb-de1dba01a393",
+     "name": "Creme de morango",
+     "price": 0
+    },
+    {
+     "id": "5e153855-950f-48e1-9c3d-a9625a73fe81",
+     "name": "Creme de amendoim",
+     "price": 0,
+     "available": false
+    },
+    {
+     "id": "02bf6f11-75c9-4aa8-bb2a-054c09f4f6c3",
+     "name": "Creme de avelã",
+     "price": 0
+    },
+    {
+     "id": "2d9d20b9-9c35-4f2c-aec6-e82315e40ce5",
+     "name": "Creme Bueno",
+     "price": 0
+    },
+    {
+     "id": "c8d9df91-f9f6-4d99-8d66-9687f0fa56b8",
+     "name": "Creme de cocco branco",
+     "price": 0
+    },
+    {
+     "id": "86a61c9f-c523-4589-bc91-12d36267c9e4",
+     "name": "Geleia de frutas vermelhas",
+     "price": 0
+    },
+    {
+     "id": "759dc098-6749-47c0-911b-1f335803b236",
+     "name": "Nutella Original",
+     "price": 500
+    }
+   ]
+  },
+  {
+   "id": "RsUteB1uo90igOBYPZey",
+   "name": "Confetes e granulados",
+   "min": 1,
+   "max": 1,
+   "kind": "chocolate",
+   "options": [
+    {
+     "id": "3a56d94f-cb15-48ec-a7ae-7a90f6c52296",
+     "name": "Confete",
+     "price": 150,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "2a24e02e-9247-41a6-986d-38ff49197889",
+     "name": "Granulado chocolate",
+     "price": 0,
+     "image": "fotos/o-granulado-chocolate.webp"
+    },
+    {
+     "id": "e7be1c7d-7817-4540-a9f8-dc8d58234bd2",
+     "name": "Granulado colorido",
+     "price": 0,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "bf327129-8210-43d5-995f-e21aeab2d0d6",
+     "name": "Jujuba",
+     "price": 0,
+     "description": "Goma sortidas",
+     "image": "fotos/o-jujuba.webp"
+    },
+    {
+     "id": "d21efe75-c0d9-4e28-bc8e-5636783f5f91",
+     "name": "Coco ralado",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "c10f5447-10e4-4884-914e-eb2716fc68f4",
+     "name": "Gotas de chocolate",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "eKAVOywTsLxsIZ7Ytnik",
+   "name": "Caldas",
+   "min": 1,
+   "max": 1,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "0dc594a5-d55d-4bed-a5a6-3046b206caa9",
+     "name": "Cobertura de morango",
+     "price": 0,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "34393dde-9932-4b15-8552-20d93e2384f5",
+     "name": "Cobertura de limão",
+     "price": 0,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "4cbf0dae-3a6c-4d2e-9ffd-8b9eaea117f7",
+     "name": "Cobertura de chocolate",
+     "price": 0,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "300e198d-ddaa-4f6c-8c7e-fe52a6f09638",
+     "name": "Cobertura de Abacaxi",
+     "price": 0,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "fb9f951e-3221-4abc-86b8-9dca30084fe3",
+     "name": "Cobertura de caramelo",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "b88b174b-2b9a-43d6-8b5f-3aff6d855993",
+     "name": "Mel",
+     "price": 0
+    },
+    {
+     "id": "650cd0c1-ae12-431e-bb2f-924f47a5ff70",
+     "name": "Sem calda",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "Vu3Yi3aMFX48iEpQHEZN",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "c9d9d76c-b08c-4f94-ae72-06556c08b4f7",
+     "name": "Sem colher",
+     "price": 0
+    },
+    {
+     "id": "f50e3fa0-2418-4562-850e-697803d98d20",
+     "name": "Com colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "6uYH8jI7fPR5e5mQbLHq",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "b053768e-b463-41d9-8698-4be94eb1cb09",
+     "name": "300 ml",
+     "price": 2000,
+     "volumeMl": 300
+    },
+    {
+     "id": "9c01098f-f8e1-40d2-b58b-195866980e7f",
+     "name": "400 ml",
+     "price": 2200,
+     "volumeMl": 400
+    },
+    {
+     "id": "1da375c4-1245-448e-825a-18f5543e96aa",
+     "name": "500 ml",
+     "price": 2400,
+     "volumeMl": 500
+    },
+    {
+     "id": "15be2b20-10a1-46ce-81f9-16c0e8043f6b",
+     "name": "700 ml",
+     "price": 2700,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "YY9AnCVGHss85DhzPIxq",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "55caa893-3cae-4546-bd14-876aaa13a884",
+     "name": "300 ml",
+     "price": 2300,
+     "volumeMl": 300
+    },
+    {
+     "id": "86e18023-ba52-417c-9e6c-cefcd35909ff",
+     "name": "400 ml",
+     "price": 2600,
+     "volumeMl": 400
+    },
+    {
+     "id": "b4a49d72-5455-4931-af1c-d8ddd2406495",
+     "name": "500 ml",
+     "price": 2900,
+     "volumeMl": 500
+    },
+    {
+     "id": "da2506d1-8a97-4532-97a9-1c14ad9bfad2",
+     "name": "700 ml",
+     "price": 3200,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "It1BiJojGfWOR5uLC6TJ",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "e6d9d3cb-d634-4f62-b823-620c6854aba7",
+     "name": "300 ml",
+     "price": 1790,
+     "volumeMl": 300
+    },
+    {
+     "id": "432a4b29-4d03-4203-aa00-13b9e615bd2d",
+     "name": "400 ml",
+     "price": 2190,
+     "volumeMl": 400
+    },
+    {
+     "id": "0f453001-d5ce-4a50-ac6d-7d654e599a3f",
+     "name": "500 ml",
+     "price": 2490,
+     "volumeMl": 500
+    },
+    {
+     "id": "d7bb29c8-ddee-4c68-9ba2-029f70ba9103",
+     "name": "700 ml",
+     "price": 2990,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "dFR3K4dDIL6PPgPV5gtt",
+   "name": "Leite condensado",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "7b440f56-ee75-4454-9f6d-5834e7632376",
+     "name": "Sim, com leite condensado",
+     "price": 0
+    },
+    {
+     "id": "3a0563c3-4b8f-4eae-b83b-ec14d8dec620",
+     "name": "Não, sem leite condensado",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "HSOjctCWqfpxN78SesZo",
+   "name": "Sabor do sorvete",
+   "min": 1,
+   "max": 2,
+   "kind": "base",
+   "options": [
+    {
+     "id": "4a9fb1e6-73ca-4dd9-a20a-050eb3d0ae67",
+     "name": "Sorvete de Morango",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "ff7044ff-ac41-435d-8d6f-bff6470fb359",
+     "name": "Sorvete de Iogurte Grego",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-iogurte-grego.webp"
+    },
+    {
+     "id": "1566ebdd-008a-47c6-b636-ad85353360d7",
+     "name": "Sorvete de Unicórnio",
+     "price": 0,
+     "max": 2
+    },
+    {
+     "id": "91df13f7-9da8-474c-a9ae-ecfbe6b26212",
+     "name": "Sorvete chocolate",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    },
+    {
+     "id": "615e211e-9b82-477e-aafe-32d1916a7947",
+     "name": "Sorvete Ninho Trufado",
+     "price": 0,
+     "max": 2,
+     "image": "fotos/o-sorvete-ninho-trufado.webp"
+    },
+    {
+     "id": "7d86444a-bb80-4f30-af66-16443022d341",
+     "name": "Sorvete Grego com cereja",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "b911b429-e1a7-4a37-b562-5748f3437cfb",
+     "name": "Sorvete de Pistache",
+     "price": 0,
+     "max": 2,
+     "available": false
+    },
+    {
+     "id": "2ad1ab9d-5e8f-4157-9489-f94a4121d054",
+     "name": "Sorvete de Baunilha",
+     "price": 0,
+     "max": 2,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "NyUxEWdXhVSGOjOaw8xI",
+   "name": "Cobertura",
+   "min": 1,
+   "max": 1,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "d3382611-af46-47f8-86bf-94364facfbd0",
+     "name": "Sem Calda",
+     "price": 0
+    },
+    {
+     "id": "580be690-2342-4752-8d94-2c9e81c4ddd1",
+     "name": "Cobertura de Morango",
+     "price": 0,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "9b3eb433-a970-487b-a878-1e9a557b0fb2",
+     "name": "Cobertura de Limão",
+     "price": 0,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "be0ec4db-a9dc-4824-b052-7aba0e282dbc",
+     "name": "Cobertura de Chocolate",
+     "price": 0,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "72024dae-56d4-4e8f-9407-a1c4d534df81",
+     "name": "Cobertura de Caramelo",
+     "price": 0,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "be4b989f-19ec-44d5-9f20-825865224318",
+     "name": "Cobertura de Abacaxi",
+     "price": 0,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "55da053d-e712-4046-a929-d2c4acdc7197",
+     "name": "Mel",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "lMGjCesMIb45HsIB4BgC",
+   "name": "Confete",
+   "min": 1,
+   "max": 1,
+   "kind": "chocolate",
+   "options": [
+    {
+     "id": "eedba27c-7ad6-47cd-b5dd-004f692b915e",
+     "name": "Sem Confete",
+     "price": 0
+    },
+    {
+     "id": "5d8fd82e-9c47-415e-a0b1-10cf8e5132fe",
+     "name": "Gotas de cookies",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "bcb39057-b1ef-4143-bd7d-1e88c4a8aa9b",
+     "name": "Granulado Colorido",
+     "price": 0,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "a02e638d-50bb-43f5-8728-e722476e296c",
+     "name": "Granulado Chocolate",
+     "price": 0,
+     "image": "fotos/o-granulado-chocolate.webp"
+    },
+    {
+     "id": "76b29fb9-ff54-4832-a897-9a858da309b1",
+     "name": "Confete",
+     "price": 0,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "51c7b43f-f028-4c53-8a42-513b75b8f087",
+     "name": "Chocobool",
+     "price": 0,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "ed1a0f1e-d399-41f3-ad00-783db4b4a92c",
+     "name": "Amendoim triturado",
+     "price": 0,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "d8bd18d7-feb2-4b13-8385-720523554b99",
+     "name": "Gotas de chocolate",
+     "price": 0
+    },
+    {
+     "id": "828a3e2f-009c-40e4-ba49-2781326f6915",
+     "name": "Coco ralado",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "f9990bea-e949-47bf-ba1f-b862e3bd7843",
+     "name": "Bolinha de cereal",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "lrqAuh2E45ZuPEtiQOts",
+   "name": "Creme",
+   "min": 1,
+   "max": 1,
+   "kind": "creme",
+   "options": [
+    {
+     "id": "540ff76d-ffa1-480d-aad8-cd95e582c6cf",
+     "name": "Não, sem creme",
+     "price": 0
+    },
+    {
+     "id": "56581c80-eb5b-4a78-8464-ed312f7b22f8",
+     "name": "Creme de Avelã",
+     "price": 0
+    },
+    {
+     "id": "0ffbfe47-1529-473e-a313-a95b1e8da4d3",
+     "name": "Creme de Ninho",
+     "price": 0
+    },
+    {
+     "id": "936cb668-319e-4a67-824e-62b5b29fa7ac",
+     "name": "Creme de Morango",
+     "price": 0
+    },
+    {
+     "id": "6a071f4e-f71c-4d86-a5cf-04eacad3da4d",
+     "name": "Creme de Amendoim",
+     "price": 0
+    },
+    {
+     "id": "520ff6dc-36d7-4036-9b0a-77f9502302df",
+     "name": "Creme de cocco branco",
+     "price": 0
+    },
+    {
+     "id": "a0036f86-ceec-44af-84f9-ad2ad002fd9c",
+     "name": "Geleia de frutas vermelhas",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "c4sXo7AMaEeTrtcAOqSL",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "93e0bd47-48f9-4e6d-a9c7-38d39e50c6c4",
+     "name": "Sem colher",
+     "price": 0
+    },
+    {
+     "id": "89abdc3a-7abc-44fb-b4e0-74dafd43b8f6",
+     "name": "Com colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "EUyKXFwCDxtbK2LegwCY",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "6beaf9c5-4be0-4810-af75-d63e6e34d7f4",
+     "name": "250 ml Garrafa",
+     "price": 1750,
+     "available": false,
+     "volumeMl": 250
+    },
+    {
+     "id": "b606c6ce-5718-49df-98cd-5af67dcf278e",
+     "name": "500 ml Garrafa",
+     "price": 2450,
+     "volumeMl": 500
+    },
+    {
+     "id": "fb16b1e2-b543-4a91-b511-e74d5ef5bc07",
+     "name": "300 ml copo",
+     "price": 1990,
+     "volumeMl": 300
+    },
+    {
+     "id": "5d45d6fa-14b0-44d0-acb0-c1fb19270ee2",
+     "name": "400 ml copo",
+     "price": 2250,
+     "volumeMl": 400
+    },
+    {
+     "id": "a5ccc6fb-58a2-4492-b3fe-214a9774f770",
+     "name": "500 ml copo",
+     "price": 2350,
+     "volumeMl": 500
+    },
+    {
+     "id": "3596d488-607d-424f-9ff9-fe24c191d195",
+     "name": "700 ml copo",
+     "price": 2900,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "SOJsqtMn0Iysmfv4tWuL",
+   "name": "Base da vitamina",
+   "min": 1,
+   "max": 1,
+   "kind": "base",
+   "options": [
+    {
+     "id": "b7087d0f-bd5e-4978-8168-cf2242f53ee7",
+     "name": "Água",
+     "price": 0
+    },
+    {
+     "id": "f36040f9-547e-4204-b54d-29bc1cc2f778",
+     "name": "Leite integral",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "9OArdR78AiUSsgF8K4UC",
+   "name": "Leite condensado",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "2bb25d12-d99a-4964-8eed-fa17ab5f9f96",
+     "name": "Com leite condensado",
+     "price": 0,
+     "description": "Batido junto"
+    },
+    {
+     "id": "8bc3c757-e97f-4df5-9d44-20e0dbb1af02",
+     "name": "Sem leite condensado",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "x2QCi8bn25Yh3HtzAm6P",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "note": "Batido junto",
+   "options": [
+    {
+     "id": "bf223591-0a61-484d-bea9-b84daa537c37",
+     "name": "Morango",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "679b0388-862e-456a-bcae-63fe94421f46",
+     "name": "Banana",
+     "price": 0,
+     "description": "Batido Junto",
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "e96dc7de-5471-45db-a1be-f9b36d279775",
+     "name": "Manga",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-manga.webp"
+    }
+   ]
+  },
+  {
+   "id": "fmpirEJnatCXO36QOPaJ",
+   "name": "Turbine a vitamina",
+   "min": 0,
+   "max": 3,
+   "note": "Batido junto com o açaí",
+   "options": [
+    {
+     "id": "e0fb8719-e5ad-4653-928c-4bc9fb21921d",
+     "name": "Paçoquinha",
+     "price": 350,
+     "max": 3
+    },
+    {
+     "id": "d0f30ab5-c8e6-4b54-92eb-a9a200b06dd4",
+     "name": "Ovomaltine",
+     "price": 450,
+     "max": 3,
+     "image": "fotos/o-ovomaltine.webp"
+    },
+    {
+     "id": "ff558b67-5411-4cbf-bdad-d472fa08f777",
+     "name": "Leite em pó",
+     "price": 200,
+     "image": "fotos/o-leite-em-po.webp"
+    }
+   ]
+  },
+  {
+   "id": "YdVeutuV71gcgEz6DIuc",
+   "name": "Creme na vitamina",
+   "min": 0,
+   "max": 2,
+   "kind": "creme",
+   "options": [
+    {
+     "id": "29a0f325-820e-4e18-ae8f-59c21e371392",
+     "name": "Creme de Leitinho",
+     "price": 350
+    },
+    {
+     "id": "c1f67d3b-d831-4482-b145-7f77b9ffc6ea",
+     "name": "Creme de Morango",
+     "price": 350
+    },
+    {
+     "id": "3516741c-201e-4d08-b02f-7061e9a564d8",
+     "name": "Creme de Amendoim",
+     "price": 300
+    },
+    {
+     "id": "1869a207-b4aa-4848-a3a7-8e7fdecf35df",
+     "name": "Creme Bueno",
+     "price": 400
+    },
+    {
+     "id": "a7fddde6-2497-4a7f-8432-1875ac8ef567",
+     "name": "Creme de Avelã",
+     "price": 400
+    },
+    {
+     "id": "a390d04d-64e5-485f-b572-65ca47de54ae",
+     "name": "Nutella Original",
+     "price": 700
+    }
+   ]
+  },
+  {
+   "id": "S8MpxDky7MW8RaiCEFJr",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "c0127ba0-4938-43e4-9a25-31ad6ef084e3",
+     "name": "250 ml GARRAFA",
+     "price": 1450,
+     "available": false,
+     "volumeMl": 250
+    },
+    {
+     "id": "e1e1eb50-adc5-4c80-a8f8-becc58ee35c8",
+     "name": "300 ml COPO",
+     "price": 1650,
+     "volumeMl": 300
+    },
+    {
+     "id": "691bdb68-05ea-46a5-87cb-4989bcbf5bc1",
+     "name": "400 ml COPO",
+     "price": 1950,
+     "volumeMl": 400
+    },
+    {
+     "id": "c03438c9-e3ca-4bcb-a078-16b530e90c62",
+     "name": "500 ml COPO",
+     "price": 2150,
+     "volumeMl": 500
+    },
+    {
+     "id": "adf7a7ca-6d15-4dfd-8345-fb0dc6a79dae",
+     "name": "700 ml COPO",
+     "price": 2450,
+     "volumeMl": 700
+    },
+    {
+     "id": "543a21e3-48cc-4f72-b1c9-fea3dc3b9bff",
+     "name": "Garrafa 500 ml",
+     "price": 2450,
+     "volumeMl": 500
+    }
+   ]
+  },
+  {
+   "id": "hx23nxIBFhXKFL7OGzkB",
+   "name": "Sabor do milk-shake",
+   "min": 1,
+   "max": 1,
+   "kind": "base",
+   "options": [
+    {
+     "id": "261366bb-3862-48eb-adc7-5797996ac8a3",
+     "name": "Sorvete de morango",
+     "price": 0,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "a5228d82-7106-4e67-a264-36f25fd548a5",
+     "name": "Sorvete de chocolate",
+     "price": 0,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    },
+    {
+     "id": "6dc39e7c-0b5d-44a8-a21b-5cb399646ac6",
+     "name": "Sorvete de Iogurte grego",
+     "price": 0,
+     "image": "fotos/o-sorvete-iogurte-grego.webp"
+    },
+    {
+     "id": "0687a5cf-6036-4ac6-b314-56c047f970f0",
+     "name": "Sorvete de Ninho Trufado",
+     "price": 0,
+     "image": "fotos/o-sorvete-ninho-trufado.webp"
+    },
+    {
+     "id": "f40852f0-171a-4b7b-8975-70c32a8f3c20",
+     "name": "Milk-Shake de Paçoquinha",
+     "price": 0,
+     "available": false
+    },
+    {
+     "id": "2a9901a4-1556-454a-a178-76895100f339",
+     "name": "Milk-shake de Açaí",
+     "price": 0
+    },
+    {
+     "id": "1bf6437b-bb50-412b-b733-774d302c9a4f",
+     "name": "Iogurte com frutas vermelhas",
+     "price": 0,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "qLahGTQ0q2re12leqBoC",
+   "name": "Calda",
+   "min": 1,
+   "max": 1,
+   "kind": "cobertura",
+   "note": "Nas laterais do copo",
+   "options": [
+    {
+     "id": "beb9f1f9-e8e1-4ce9-a990-2ea7e9241c89",
+     "name": "Com Leite condensado",
+     "price": 0
+    },
+    {
+     "id": "63916a4b-3d64-47f7-8e30-f6ae70da0892",
+     "name": "Com Cobertura de Chocolate",
+     "price": 0,
+     "description": "Nas Laterais do copo",
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "05aa3305-d5a0-4b4a-bf74-6c263e1065e8",
+     "name": "Com Cobertura de Morango",
+     "price": 0,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "a67d25bd-7977-4881-8c7e-7dde17fecbcd",
+     "name": "Cobertura de caramelo",
+     "price": 0,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "6f88186b-b30f-4893-ba15-e883d61979c0",
+     "name": "Cobertura de limão",
+     "price": 0,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "69f25c18-3142-4b67-a684-3fa0f1c52c70",
+     "name": "Cobertura de abacaxi",
+     "price": 0,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "76469f31-791b-413e-b620-28b3f311c3b7",
+     "name": "NÃO, sem cobertura",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "eX0b9ogq1K2iXnoieAvV",
+   "name": "Copo",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "e4d3287e-3e93-4d49-af57-b453b2a82f99",
+     "name": "300 ml",
+     "price": 2400
+    },
+    {
+     "id": "d9bfa509-0b1f-42c0-9ee6-731ec19414b1",
+     "name": "400 ml",
+     "price": 2800
+    },
+    {
+     "id": "06dc6da0-9553-4e5b-afa5-c957c1eec80b",
+     "name": "500 ml",
+     "price": 3200
+    },
+    {
+     "id": "502cd0c5-6a4e-4a3e-a2f9-b19f1bd19b12",
+     "name": "700 ml",
+     "price": 3600
+    }
+   ]
+  },
+  {
+   "id": "Ta9l2Xm2RvViYXKnyNpz",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "66498d1e-8b09-4f44-b0ab-90034831c2e9",
+     "name": "300 ml",
+     "price": 2300,
+     "volumeMl": 300
+    },
+    {
+     "id": "c24b2574-6c00-40f9-9fea-4ecf4d3eaa40",
+     "name": "400 ml",
+     "price": 2600,
+     "volumeMl": 400
+    },
+    {
+     "id": "bb034e85-3d19-4c2d-9625-736414165244",
+     "name": "500 ml",
+     "price": 2900,
+     "volumeMl": 500
+    },
+    {
+     "id": "e3eafd71-b94f-4e57-8495-da230268d01a",
+     "name": "700 ml",
+     "price": 3200,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "xq02TvWigRv4XD8DNJVW",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "29bce577-ec83-42d5-a048-d4058ffdb9fa",
+     "name": "300 ml",
+     "price": 2500,
+     "volumeMl": 300
+    },
+    {
+     "id": "8af771ae-2384-4c13-8edc-bb64031e2e7f",
+     "name": "400 ml",
+     "price": 2800,
+     "volumeMl": 400
+    },
+    {
+     "id": "cb84580c-c0c8-46f8-b307-8d2e121600df",
+     "name": "500 ml",
+     "price": 3100,
+     "volumeMl": 500
+    },
+    {
+     "id": "65579124-a74a-4f94-a9b9-f788e76c971d",
+     "name": "700 ml",
+     "price": 3500,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "31xL3Key7ge3app0AK8o",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "1700512c-bd7a-4f2d-b52e-219b1e39b32c",
+     "name": "300 ml",
+     "price": 2950,
+     "volumeMl": 300
+    },
+    {
+     "id": "54fa8f6a-2ac9-41b5-921d-5198520f49f4",
+     "name": "400 ml",
+     "price": 3250,
+     "volumeMl": 400
+    },
+    {
+     "id": "849e614f-2533-45dc-82c8-98719d533456",
+     "name": "500 ml",
+     "price": 3550,
+     "volumeMl": 500
+    },
+    {
+     "id": "806ae757-4250-4e6e-a770-00aeeaf71960",
+     "name": "700 ml",
+     "price": 3950,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "nOlINm5TElAQ7waH3gG1",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "ab89caab-35d4-463b-959f-6e76eb17c78a",
+     "name": "300 ml",
+     "price": 1750,
+     "volumeMl": 300
+    },
+    {
+     "id": "7e4bea8a-1c86-4527-8e32-93888fb4233a",
+     "name": "400 ml",
+     "price": 2050,
+     "volumeMl": 400
+    },
+    {
+     "id": "901d48f9-fd5d-4003-b308-70226f500ad8",
+     "name": "500 ml",
+     "price": 2350,
+     "volumeMl": 500
+    },
+    {
+     "id": "ccbad53d-01dc-4855-9173-53a3277e4bb9",
+     "name": "700 ml",
+     "price": 2750,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "fzp4YJLPYTFP4x71O97j",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "144c3c8f-4e2f-42c8-a623-83baf05830a0",
+     "name": "300 ml",
+     "price": 1850,
+     "volumeMl": 300
+    },
+    {
+     "id": "d44f8ba2-8c38-492c-95df-66341cc5fe70",
+     "name": "400 ml",
+     "price": 2150,
+     "volumeMl": 400
+    },
+    {
+     "id": "f3c3853c-b374-4048-8907-f8a180ee1d39",
+     "name": "500 ml",
+     "price": 2450,
+     "volumeMl": 500
+    },
+    {
+     "id": "97554dc8-97a1-447c-8545-72e992acf829",
+     "name": "700 ml",
+     "price": 2650,
+     "volumeMl": 700
+    }
+   ]
+  },
+  {
+   "id": "GwRVo9dHsXc4vv9ZzCY7",
+   "name": "Qual acompanhamento ?",
+   "min": 1,
+   "max": 1,
+   "note": "Pote de 140 ml",
+   "options": [
+    {
+     "id": "1eb83b33-e07b-491a-bf57-a927cd5bab2f",
+     "name": "Confete",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "49ed91f9-2e23-4690-ae41-06cefefc73f7",
+     "name": "Amendoim triturado",
+     "price": 0,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "e076c818-6494-45c9-89bf-4efd7a5c10dd",
+     "name": "Nescobool cereal",
+     "price": 0
+    },
+    {
+     "id": "441b3282-25f0-4d33-912b-6cb3a8439bcf",
+     "name": "Granulado colorido",
+     "price": 0,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "6f395369-413f-459b-86fd-e64db84e7347",
+     "name": "Gotas de chocolate",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "hEPcEcgsm6hMa4CmATsa",
+   "name": "Gostaria de turbinar seu kit?",
+   "min": 0,
+   "max": 10,
+   "note": "Pote 140 ml",
+   "options": [
+    {
+     "id": "2a35335f-a8b2-4a03-9614-deb67bed084d",
+     "name": "Gotas de cookies",
+     "price": 299,
+     "max": 3,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "83e04bc2-41bf-4a88-a382-d867c1ec4421",
+     "name": "Granulado colorido",
+     "price": 299,
+     "max": 3,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "aa5619b9-a94f-4244-93a4-0bf9b813ff6c",
+     "name": "Farofa de paçoca crocante",
+     "price": 299,
+     "max": 3
+    },
+    {
+     "id": "af0c4e26-4ce5-4341-b5d0-8d82e410b8c9",
+     "name": "Leite condensado",
+     "price": 350,
+     "max": 3
+    },
+    {
+     "id": "a284ff2e-47fb-4747-9005-5c0d2aeeffad",
+     "name": "Paçoca triturada",
+     "price": 390,
+     "max": 3,
+     "image": "fotos/o-pacoca-triturada.webp"
+    },
+    {
+     "id": "4da17ab6-edef-4279-b344-e612bd8d62b4",
+     "name": "Leite em pó",
+     "price": 390,
+     "max": 3,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "36c10f4c-c641-4760-a627-f6e9b86efeb5",
+     "name": "Confete mini",
+     "price": 500,
+     "max": 3,
+     "available": false
+    },
+    {
+     "id": "7c9320fc-b350-4e04-b86f-e72c5bc068eb",
+     "name": "Granola",
+     "price": 390,
+     "max": 3,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "46c06a5c-3c05-4150-97bd-5fd8e5511caf",
+     "name": "Ovomaltine",
+     "price": 500,
+     "max": 3,
+     "image": "fotos/o-ovomaltine.webp"
+    },
+    {
+     "id": "50a80aa2-44a0-46ec-a713-87e9aa25665d",
+     "name": "Amendoim triturado",
+     "price": 390,
+     "max": 3,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "2dadc8ff-2282-419e-ba62-3b74dc03de5b",
+     "name": "Chocobool",
+     "price": 500,
+     "max": 3,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "93c3544f-3077-4f1e-881b-1649ee95f131",
+     "name": "Banana",
+     "price": 400,
+     "max": 3,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "52c5fb3c-a4eb-4b39-9b59-4b31ad53d7cb",
+     "name": "Morango",
+     "price": 600,
+     "max": 3,
+     "available": false,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "ab66ea99-5fa2-4cce-a515-016d363f62b1",
+     "name": "Kiwi",
+     "price": 500,
+     "max": 3,
+     "available": false,
+     "image": "fotos/o-kiwi.webp"
+    },
+    {
+     "id": "7580e4ff-d371-4562-a16d-13841e8e34c5",
+     "name": "Uva verde",
+     "price": 500,
+     "max": 3,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "40a57a12-0344-4b5f-a53d-eeddc1ca8ee5",
+     "name": "Creme de ninho",
+     "price": 1200,
+     "description": "Creme de ninho 90 g ( pote de 140 ml igual aos demais)",
+     "max": 5,
+     "available": false
+    },
+    {
+     "id": "5685c24c-4204-4041-9b58-ca525b52f82d",
+     "name": "Creme de avelã",
+     "price": 1200,
+     "description": "Creme de avelã 90 g (pote de 140 ml igual aos demais)",
+     "max": 6,
+     "available": false
+    }
+   ]
+  },
+  {
+   "id": "DLqLu1Gc4gCc1g2mHXW4",
+   "name": "Sabor da massa",
+   "min": 5,
+   "max": 5,
+   "kind": "base",
+   "options": [
+    {
+     "id": "1dead7a2-efaf-4e67-be11-0163e884f63a",
+     "name": "Açaí Natural",
+     "price": 0,
+     "max": 5
+    },
+    {
+     "id": "3da04f1d-90ce-4ab1-b9ff-b1957f35cba6",
+     "name": "Sorvete de Niho",
+     "price": 0,
+     "max": 5
+    },
+    {
+     "id": "86d43ef1-eb9e-46c4-893f-2842c68936c1",
+     "name": "Sorvete de Unicórnio",
+     "price": 0,
+     "max": 5
+    },
+    {
+     "id": "7e096b96-b8c8-43ad-bd11-f071cff75672",
+     "name": "Sorvete de Iogurte grego",
+     "price": 0,
+     "max": 5,
+     "image": "fotos/o-sorvete-iogurte-grego.webp"
+    },
+    {
+     "id": "5ca66815-f3ed-4c20-9d5e-fe50b1e5a42a",
+     "name": "Sorvete de Morango",
+     "price": 0,
+     "image": "fotos/o-sorvete-morango.webp"
+    },
+    {
+     "id": "a8033b86-3183-454b-8ff6-ed357fccba78",
+     "name": "Sorvete de Grego com Cereja",
+     "price": 0,
+     "max": 5,
+     "available": false
+    },
+    {
+     "id": "040b2e92-ed3e-45e3-a774-923e03eb03a9",
+     "name": "Sorvete de Chocolate",
+     "price": 0,
+     "max": 5,
+     "available": false,
+     "image": "fotos/o-sorvete-chocolate.webp"
+    }
+   ]
+  },
+  {
+   "id": "6vNFd5et7HGGHnDUJtGH",
+   "name": "Cereais",
+   "min": 1,
+   "max": 1,
+   "note": "Dividido nas camadas do copo. Na marmita, só na finalização.",
+   "options": [
+    {
+     "id": "6e87df0d-4c22-405b-94a1-69caed58b2cb",
+     "name": "Granola",
+     "price": 0,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "0ba6c0ae-f0cd-4859-b2f2-9bbe59ff8026",
+     "name": "Sucrilhos",
+     "price": 0,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "3d3527db-4b23-4e85-9707-9e461190aec8",
+     "name": "Choco Power Ball",
+     "price": 200,
+     "image": "fotos/o-choco-power-ball.webp"
+    },
+    {
+     "id": "8d8cc1e0-360b-40b7-a23c-5f76334163b6",
+     "name": "Chocobool",
+     "price": 200,
+     "image": "fotos/o-chocobool.webp"
+    },
+    {
+     "id": "c4eeafe5-9095-4d04-a3bf-f1f52eb44c3c",
+     "name": "Amendoim triturado",
+     "price": 0,
+     "image": "fotos/o-amendoim-triturado.webp"
+    },
+    {
+     "id": "0cb81581-d2f2-4207-9443-84844747aed2",
+     "name": "Gotas de cookies",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-gotas-cookies.webp"
+    },
+    {
+     "id": "de49c7ad-b082-40a7-8886-8dd2e6507017",
+     "name": "Gotas de chocolate",
+     "price": 0
+    },
+    {
+     "id": "4c5b1d44-2f68-4962-87c8-8acdfcb18aee",
+     "name": "Bolinha de Cereal",
+     "price": 0
+    },
+    {
+     "id": "9151b06b-085c-4d94-bc6c-4979dc2e83d5",
+     "name": "Cereal colorido",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "ZGXR3UcLitZnRoXvBTaW",
+   "name": "Diversos",
+   "min": 1,
+   "max": 1,
+   "kind": "outro",
+   "options": [
+    {
+     "id": "9378fd3e-9eb5-4316-9867-530f46986661",
+     "name": "Ovomaltine",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-ovomaltine.webp"
+    },
+    {
+     "id": "301c41c3-7c20-4399-a242-95ad1ae7552c",
+     "name": "Paçoquita triturada",
+     "price": 0,
+     "image": "fotos/o-pacoquita-triturada.webp"
+    },
+    {
+     "id": "f7501611-52f7-4824-a163-f5d714e3e021",
+     "name": "Leite em pó",
+     "price": 0,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "3d6b0180-452d-4d01-ba7c-a17f8290b5bd",
+     "name": "Farofa crocante de paçoquinha",
+     "price": 0,
+     "image": "fotos/o-farofa-crocante-pacoquinha.webp"
+    }
+   ]
+  },
+  {
+   "id": "ir1G1SLWLiF2HsQesfE7",
+   "name": "Fruta",
+   "min": 1,
+   "max": 1,
+   "kind": "fruta",
+   "options": [
+    {
+     "id": "0b5c3bf9-53cb-4ce2-9c38-3b144288bc02",
+     "name": "Banana",
+     "price": 0,
+     "image": "fotos/o-banana.webp"
+    },
+    {
+     "id": "acd913b3-e913-4fd2-8c75-b44bf57be202",
+     "name": "Morango",
+     "price": 200,
+     "image": "fotos/o-morango.webp"
+    },
+    {
+     "id": "59351c1d-cadb-4f53-b5bf-5da5d9ae30c6",
+     "name": "Uva verde",
+     "price": 0,
+     "image": "fotos/o-uva-verde.webp"
+    },
+    {
+     "id": "1bccc1b8-ac17-4edd-8698-9ad547728f34",
+     "name": "Manga",
+     "price": 0,
+     "image": "fotos/o-manga.webp"
+    },
+    {
+     "id": "4db1e737-8bbd-4bba-8b4b-81e45e3b9567",
+     "name": "Maçã",
+     "price": 0,
+     "image": "fotos/o-maca.webp"
+    },
+    {
+     "id": "efa94d37-cc2c-4bdd-81f5-50b57ccf19ee",
+     "name": "Sem fruta",
+     "price": 0,
+     "description": "Sem fruta mais de outro complemento"
+    },
+    {
+     "id": "5783e680-fbfe-4cd2-a8d0-22f482378070",
+     "name": "Kiwi",
+     "price": 200,
+     "image": "fotos/o-kiwi.webp"
+    }
+   ]
+  },
+  {
+   "id": "aKUasNspBA2BUAhFeLxt",
+   "name": "Cremes",
+   "min": 1,
+   "max": 1,
+   "kind": "creme",
+   "options": [
+    {
+     "id": "85458150-cf38-4473-a2aa-eee19cbe82f4",
+     "name": "Creme de morango",
+     "price": 0
+    },
+    {
+     "id": "c0cdcdf6-5ee9-497e-a380-5bdafa0a70e4",
+     "name": "Creme de Ninho",
+     "price": 0
+    },
+    {
+     "id": "a522fe52-2d86-4c4b-b699-6888803527ab",
+     "name": "Creme de avelã",
+     "price": 0
+    },
+    {
+     "id": "e04fdbf4-f579-42cd-b37e-c9d1f567d87b",
+     "name": "Creme de Amendoim",
+     "price": 0
+    },
+    {
+     "id": "8444365d-2f26-462b-a224-23e2a2200327",
+     "name": "Creme bueno",
+     "price": 0
+    },
+    {
+     "id": "d2c56a2e-a7a7-47b2-bd6c-3cf32bb8f50a",
+     "name": "Creme de cocco bianco",
+     "price": 0
+    },
+    {
+     "id": "16d4cd29-48d5-4354-8452-9eb64e3c58ef",
+     "name": "Geleia de frutas vermelhas",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "acNkWdUypWtKVXH2DN5X",
+   "name": "Confetes e granulados",
+   "min": 1,
+   "max": 1,
+   "kind": "chocolate",
+   "options": [
+    {
+     "id": "3d62ddae-f4a9-4ece-87f6-bb5e7b3ff5ad",
+     "name": "Granulado colorido",
+     "price": 0,
+     "image": "fotos/o-granulado-colorido.webp"
+    },
+    {
+     "id": "67b33451-79da-40cc-9bbe-0171251be6cf",
+     "name": "Granulado chocolate",
+     "price": 0,
+     "image": "fotos/o-granulado-chocolate.webp"
+    },
+    {
+     "id": "122dca84-bd8b-406f-b136-9e393076e847",
+     "name": "Confete",
+     "price": 150,
+     "image": "fotos/o-confete.webp"
+    },
+    {
+     "id": "31dc9bdf-42d4-450b-ac72-f1ea588debce",
+     "name": "Jujuba",
+     "price": 0,
+     "description": "Goma sortidas",
+     "image": "fotos/o-jujuba.webp"
+    },
+    {
+     "id": "dbdbb575-38f6-4fbe-a51f-cc300183869e",
+     "name": "Coco ralado",
+     "price": 0,
+     "available": false,
+     "image": "fotos/o-coco-ralado.webp"
+    },
+    {
+     "id": "4e044b51-5256-46c0-b62f-80aeaa00b64f",
+     "name": "Gotas de chocolate",
+     "price": 0
+    },
+    {
+     "id": "51f4444b-3125-4fe5-80b6-4f1556a606b4",
+     "name": "Bolinha de Cereal",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "dglYZpTpt1bkz1iXGETi",
+   "name": "Caldas",
+   "min": 1,
+   "max": 1,
+   "kind": "cobertura",
+   "options": [
+    {
+     "id": "5b2be763-14ce-451f-9e83-9193a9cce7d2",
+     "name": "Cobertura de morango",
+     "price": 0,
+     "image": "fotos/o-cobertura-morango.webp"
+    },
+    {
+     "id": "17bea52a-7904-4c55-9d17-0b46cd681c55",
+     "name": "Cobertura de chocolate",
+     "price": 0,
+     "image": "fotos/o-cobertura-chocolate.webp"
+    },
+    {
+     "id": "e51f3dfd-4a19-4687-8768-6e9fb6cbf0a6",
+     "name": "Cobertura de Caramelo",
+     "price": 0,
+     "image": "fotos/o-cobertura-caramelo.webp"
+    },
+    {
+     "id": "901b7521-23fa-4b90-a6c3-667f4c532b59",
+     "name": "Cobertura de Abacaxi",
+     "price": 0,
+     "image": "fotos/o-cobertura-abacaxi.webp"
+    },
+    {
+     "id": "7cb4c1f1-1a3e-43e0-bc9d-10b406b8065c",
+     "name": "Cobertura de limao",
+     "price": 0,
+     "image": "fotos/o-cobertura-limao.webp"
+    },
+    {
+     "id": "c97aeb9b-f9e1-49fc-81f0-fe507c2f3028",
+     "name": "Mel",
+     "price": 0
+    },
+    {
+     "id": "47aa710c-89c1-4939-8209-d8f99a87c313",
+     "name": "Sem cobertura",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "qnvEmWJGl9MpwvvXVal6",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "3af0feb8-7a54-42d2-82d8-5977f4a62303",
+     "name": "Com Colher",
+     "price": 0
+    },
+    {
+     "id": "5d014e1d-2e01-43ec-b008-f2aff5c0b4f8",
+     "name": "Sem colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "SZaXKGIJ2GyXZ3k0E81o",
+   "name": "Tamanho",
+   "min": 1,
+   "max": 1,
+   "kind": "tamanho",
+   "options": [
+    {
+     "id": "50584392-16bd-4ac0-8837-591f00b3bb10",
+     "name": "300 ml",
+     "price": 1890,
+     "volumeMl": 300
+    },
+    {
+     "id": "9789d816-dcb0-42e0-b938-57cd3c641b09",
+     "name": "400 ml",
+     "price": 2490,
+     "volumeMl": 400
+    },
+    {
+     "id": "4cada5b1-d0d7-4040-a354-20e59ddf2d9f",
+     "name": "500 ml",
+     "price": 2690,
+     "volumeMl": 500
+    }
+   ]
+  },
+  {
+   "id": "QKE37gcAqwIhTG5tFrm6",
+   "name": "Qual acompanhamento?",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "ec8fca74-8616-47c9-9d93-c5010a1647d5",
+     "name": "Sem nada apenas frutas",
+     "price": 0
+    },
+    {
+     "id": "29251887-b4f8-4f35-9e82-2ae44d46b4ca",
+     "name": "Leite condensado",
+     "price": 0
+    },
+    {
+     "id": "549946bf-6220-4862-a0f6-c23bd2baa23a",
+     "name": "Mel",
+     "price": 0
+    },
+    {
+     "id": "fca47417-0f74-4889-be3c-ad28427c9c80",
+     "name": "Mel com leite condensado",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "Z1KHleLFnMd9S2ZOA4xQ",
+   "name": "Mais complemento?",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "978851a0-3df6-4427-bd0f-4e87e464aa11",
+     "name": "Com leite em pó",
+     "price": 0,
+     "image": "fotos/o-leite-em-po.webp"
+    },
+    {
+     "id": "c861e8cc-5d5d-42ca-b38f-f6d765bae7c2",
+     "name": "Sem leite em pó",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "KRqsVN1zavWMQFXoqcNI",
+   "name": "Complemento extra?",
+   "min": 1,
+   "max": 1,
+   "options": [
+    {
+     "id": "0e553516-892d-4b52-94e1-a1fa05388794",
+     "name": "Com Granola",
+     "price": 0,
+     "image": "fotos/o-granola.webp"
+    },
+    {
+     "id": "d0282512-ad93-444a-ae93-1488d960ef29",
+     "name": "Sem granola",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "emj2484OlvGoeXlO7ybM",
+   "name": "Colher",
+   "min": 1,
+   "max": 1,
+   "kind": "detalhe",
+   "options": [
+    {
+     "id": "3dc399b4-b0cb-44e3-9eb0-1ef96e7dc9f7",
+     "name": "Com colher",
+     "price": 0
+    },
+    {
+     "id": "cb9c7114-8306-44b3-945f-8e6fc4c85ed7",
+     "name": "Sem colher",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "YVZDBT5kpZs8ZfFc0a6R",
+   "name": "Gostaria de turbinar sua salada?",
+   "min": 0,
+   "max": 2,
+   "note": "Adicional em camadas",
+   "options": [
+    {
+     "id": "dc0f4d9b-37c3-448d-9646-bb6c369367a6",
+     "name": "Paçoquinha",
+     "price": 350,
+     "max": 2
+    },
+    {
+     "id": "f189559c-ef61-4e57-87a6-4e54e613e660",
+     "name": "Ovomaltine",
+     "price": 350,
+     "max": 2,
+     "available": false,
+     "image": "fotos/o-ovomaltine.webp"
+    },
+    {
+     "id": "18eb904a-2197-4814-a667-0a87bbf0d331",
+     "name": "Sucrilhos",
+     "price": 350,
+     "max": 2,
+     "image": "fotos/o-sucrilhos.webp"
+    },
+    {
+     "id": "08887f54-e52d-4c4d-b39b-0e6df2f08d34",
+     "name": "Creme de ninho 30 g",
+     "price": 450,
+     "description": "Adicional na finalização",
+     "max": 2
+    },
+    {
+     "id": "64df8232-76d0-4aff-925b-12a6ff8f8d0b",
+     "name": "Creme de avelã 30 g",
+     "price": 450,
+     "description": "Adicional na finalização",
+     "max": 2
+    },
+    {
+     "id": "66083d2e-cff9-441e-83d9-d86345711030",
+     "name": "Nutella original 30 g",
+     "price": 550,
+     "description": "Adicional na finalização ou nas laterais (colocar na descrição qual opção desejada)",
+     "max": 2,
+     "available": false
+    }
+   ]
+  }
+ ]
+}

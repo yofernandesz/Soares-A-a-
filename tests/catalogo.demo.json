@@ -1,0 +1,783 @@
+{
+  "demo": true,
+  "updatedAt": "2026-01-01",
+  "store": {
+    "name": "Soares Açaí",
+    "officialUrl": "https://menu.brendi.com.br/soares-acai",
+    "payments": [
+      "Pagamento teste A",
+      "Dinheiro"
+    ],
+    "units": [
+      {
+        "id": "u1",
+        "name": "Unidade de teste",
+        "address": "Endereço de teste, 0",
+        "hours": [
+          {
+            "day": 0,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 1,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 2,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 3,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 4,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 5,
+            "open": "00:00",
+            "close": "23:59"
+          },
+          {
+            "day": 6,
+            "open": "00:00",
+            "close": "23:59"
+          }
+        ],
+        "delivery": true,
+        "pickup": true,
+        "minOrder": 2222,
+        "deliveryFee": null,
+        "whatsapp": "5500000000000"
+      }
+    ]
+  },
+  "builderProductId": "m300",
+  "heroProductId": "m500",
+  "combosCategoryId": "combos",
+  "categories": [
+    {
+      "id": "promos",
+      "name": "Promoções",
+      "layout": "vitrine"
+    },
+    {
+      "id": "monte",
+      "name": "Monte seu açaí",
+      "description": "Você escolhe tamanho, base e complementos."
+    },
+    {
+      "id": "copos",
+      "name": "Copos com complementos"
+    },
+    {
+      "id": "combos",
+      "name": "Combos para compartilhar",
+      "layout": "vitrine"
+    },
+    {
+      "id": "gelados",
+      "name": "Sorvetes e milk-shakes"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "layout": "lista",
+      "suggest": true,
+      "onlyWithFood": true
+    }
+  ],
+  "products": [
+    {
+      "id": "promo1",
+      "categoryId": "promos",
+      "name": "Copo promocional de teste",
+      "price": 1111,
+      "available": true,
+      "groups": [
+        "base"
+      ],
+      "originalPrice": 1333,
+      "volumeMl": 400,
+      "description": "Açaí, creme de ninho, morango e leite condensado"
+    },
+    {
+      "id": "promo2",
+      "categoryId": "promos",
+      "name": "Dupla promocional de teste",
+      "price": 2222,
+      "available": true,
+      "groups": [
+        "c1",
+        "c2"
+      ],
+      "originalPrice": 2666,
+      "art": "combo",
+      "description": "Dois copos: morango, banana, granola e calda de chocolate"
+    },
+    {
+      "id": "m300",
+      "categoryId": "monte",
+      "name": "Açaí de teste 300 ml",
+      "price": 1111,
+      "available": true,
+      "groups": [
+        "base",
+        "comp3",
+        "extra"
+      ],
+      "builder": true,
+      "family": "monte",
+      "sizeLabel": "300 ml",
+      "volumeMl": 300
+    },
+    {
+      "id": "m500",
+      "categoryId": "monte",
+      "name": "Açaí de teste 500 ml",
+      "price": 1555,
+      "available": true,
+      "groups": [
+        "base",
+        "comp5",
+        "extra"
+      ],
+      "builder": true,
+      "family": "monte",
+      "sizeLabel": "500 ml",
+      "volumeMl": 500
+    },
+    {
+      "id": "m700",
+      "categoryId": "monte",
+      "name": "Açaí de teste 700 ml",
+      "price": 1999,
+      "available": true,
+      "groups": [
+        "base",
+        "comp7",
+        "extra"
+      ],
+      "builder": true,
+      "family": "monte",
+      "sizeLabel": "700 ml",
+      "volumeMl": 700
+    },
+    {
+      "id": "c1p",
+      "categoryId": "copos",
+      "name": "Copo de teste: morango",
+      "price": 1444,
+      "available": true,
+      "groups": [],
+      "volumeMl": 400,
+      "description": "Açaí, creme de ninho, morango e leite em pó"
+    },
+    {
+      "id": "c2p",
+      "categoryId": "copos",
+      "name": "Copo de teste: chocolate",
+      "price": 1444,
+      "available": true,
+      "groups": [],
+      "volumeMl": 400,
+      "description": "Açaí, creme de avelã, wafer, confete e calda de chocolate"
+    },
+    {
+      "id": "c3p",
+      "categoryId": "copos",
+      "name": "Copo de teste: tropical",
+      "price": 1444,
+      "available": false,
+      "groups": [],
+      "volumeMl": 400,
+      "description": "Açaí, creme de cupuaçu, manga, kiwi e coco ralado"
+    },
+    {
+      "id": "c4p",
+      "categoryId": "copos",
+      "name": "Copo de teste: crocante",
+      "price": 1444,
+      "available": true,
+      "groups": [],
+      "volumeMl": 400,
+      "description": "Açaí, banana, granola, paçoca e mel"
+    },
+    {
+      "id": "k1",
+      "categoryId": "combos",
+      "name": "Combo de teste, dois copos",
+      "price": 2888,
+      "available": true,
+      "groups": [
+        "c1",
+        "c2"
+      ],
+      "art": "combo",
+      "builder": true,
+      "description": "Dois copos: banana, granola, morango e leite condensado"
+    },
+    {
+      "id": "k2",
+      "categoryId": "combos",
+      "name": "Tigela de teste, 1 litro",
+      "price": 3333,
+      "available": true,
+      "groups": [],
+      "art": "tigela",
+      "volumeMl": 1000,
+      "description": "Açaí, morango, banana, confete e granola"
+    },
+    {
+      "id": "g1",
+      "categoryId": "gelados",
+      "name": "Milk-shake de teste",
+      "price": 1222,
+      "available": true,
+      "groups": [],
+      "art": "shake",
+      "description": "Creme de morango, chantilly e cereja"
+    },
+    {
+      "id": "g2",
+      "categoryId": "gelados",
+      "name": "Sorvete de teste",
+      "price": 888,
+      "available": true,
+      "groups": [],
+      "art": "tigela",
+      "description": "Sorvete, calda de chocolate e wafer"
+    },
+    {
+      "id": "b1",
+      "categoryId": "bebidas",
+      "name": "Água de teste",
+      "price": 222,
+      "available": true,
+      "groups": [],
+      "art": "bebida"
+    },
+    {
+      "id": "b2",
+      "categoryId": "bebidas",
+      "name": "Refrigerante de teste",
+      "price": 444,
+      "available": true,
+      "groups": [],
+      "art": "bebida",
+      "description": "Lata 350 ml"
+    },
+    {
+      "id": "b3",
+      "categoryId": "bebidas",
+      "name": "Suco de teste",
+      "price": 555,
+      "available": false,
+      "groups": [],
+      "art": "bebida"
+    }
+  ],
+  "groups": [
+    {
+      "id": "base",
+      "name": "Escolha a base",
+      "min": 1,
+      "max": 1,
+      "kind": "base",
+      "options": [
+        {
+          "id": "acai",
+          "name": "Açaí tradicional",
+          "price": 0
+        },
+        {
+          "id": "meio",
+          "name": "Açaí com sorvete",
+          "price": 0,
+          "description": "Metade de cada"
+        },
+        {
+          "id": "cupua",
+          "name": "Creme de cupuaçu",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "comp3",
+      "name": "Complementos",
+      "min": 0,
+      "max": 3,
+      "options": [
+        {
+          "id": "morango",
+          "name": "Morango",
+          "price": 0
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 0
+        },
+        {
+          "id": "uva",
+          "name": "Uva",
+          "price": 0
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "ninho",
+          "name": "Creme de ninho",
+          "price": 0
+        },
+        {
+          "id": "avela",
+          "name": "Creme de avelã",
+          "price": 111
+        },
+        {
+          "id": "cupu",
+          "name": "Creme de cupuaçu",
+          "price": 0
+        },
+        {
+          "id": "oreo",
+          "name": "Biscoito de chocolate",
+          "price": 0
+        },
+        {
+          "id": "confete",
+          "name": "Confete",
+          "price": 0
+        },
+        {
+          "id": "wafer",
+          "name": "Wafer",
+          "price": 111
+        },
+        {
+          "id": "granola",
+          "name": "Granola",
+          "price": 0
+        },
+        {
+          "id": "pacoca",
+          "name": "Paçoca",
+          "price": 0
+        },
+        {
+          "id": "cond",
+          "name": "Leite condensado",
+          "price": 0
+        },
+        {
+          "id": "calda",
+          "name": "Calda de chocolate",
+          "price": 0
+        },
+        {
+          "id": "po",
+          "name": "Leite em pó",
+          "price": 0
+        },
+        {
+          "id": "coco",
+          "name": "Coco ralado",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "comp5",
+      "name": "Complementos",
+      "min": 0,
+      "max": 5,
+      "options": [
+        {
+          "id": "morango",
+          "name": "Morango",
+          "price": 0
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 0
+        },
+        {
+          "id": "uva",
+          "name": "Uva",
+          "price": 0
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "ninho",
+          "name": "Creme de ninho",
+          "price": 0
+        },
+        {
+          "id": "avela",
+          "name": "Creme de avelã",
+          "price": 111
+        },
+        {
+          "id": "cupu",
+          "name": "Creme de cupuaçu",
+          "price": 0
+        },
+        {
+          "id": "oreo",
+          "name": "Biscoito de chocolate",
+          "price": 0
+        },
+        {
+          "id": "confete",
+          "name": "Confete",
+          "price": 0
+        },
+        {
+          "id": "wafer",
+          "name": "Wafer",
+          "price": 111
+        },
+        {
+          "id": "granola",
+          "name": "Granola",
+          "price": 0
+        },
+        {
+          "id": "pacoca",
+          "name": "Paçoca",
+          "price": 0
+        },
+        {
+          "id": "cond",
+          "name": "Leite condensado",
+          "price": 0
+        },
+        {
+          "id": "calda",
+          "name": "Calda de chocolate",
+          "price": 0
+        },
+        {
+          "id": "po",
+          "name": "Leite em pó",
+          "price": 0
+        },
+        {
+          "id": "coco",
+          "name": "Coco ralado",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "comp7",
+      "name": "Complementos",
+      "min": 0,
+      "max": 7,
+      "options": [
+        {
+          "id": "morango",
+          "name": "Morango",
+          "price": 0
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 0
+        },
+        {
+          "id": "uva",
+          "name": "Uva",
+          "price": 0
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "ninho",
+          "name": "Creme de ninho",
+          "price": 0
+        },
+        {
+          "id": "avela",
+          "name": "Creme de avelã",
+          "price": 111
+        },
+        {
+          "id": "cupu",
+          "name": "Creme de cupuaçu",
+          "price": 0
+        },
+        {
+          "id": "oreo",
+          "name": "Biscoito de chocolate",
+          "price": 0
+        },
+        {
+          "id": "confete",
+          "name": "Confete",
+          "price": 0
+        },
+        {
+          "id": "wafer",
+          "name": "Wafer",
+          "price": 111
+        },
+        {
+          "id": "granola",
+          "name": "Granola",
+          "price": 0
+        },
+        {
+          "id": "pacoca",
+          "name": "Paçoca",
+          "price": 0
+        },
+        {
+          "id": "cond",
+          "name": "Leite condensado",
+          "price": 0
+        },
+        {
+          "id": "calda",
+          "name": "Calda de chocolate",
+          "price": 0
+        },
+        {
+          "id": "po",
+          "name": "Leite em pó",
+          "price": 0
+        },
+        {
+          "id": "coco",
+          "name": "Coco ralado",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "name": "Complementos do copo 1",
+      "min": 1,
+      "max": 3,
+      "options": [
+        {
+          "id": "morango",
+          "name": "Morango",
+          "price": 0
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 0
+        },
+        {
+          "id": "uva",
+          "name": "Uva",
+          "price": 0
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "ninho",
+          "name": "Creme de ninho",
+          "price": 0
+        },
+        {
+          "id": "avela",
+          "name": "Creme de avelã",
+          "price": 111
+        },
+        {
+          "id": "cupu",
+          "name": "Creme de cupuaçu",
+          "price": 0
+        },
+        {
+          "id": "oreo",
+          "name": "Biscoito de chocolate",
+          "price": 0
+        },
+        {
+          "id": "confete",
+          "name": "Confete",
+          "price": 0
+        },
+        {
+          "id": "wafer",
+          "name": "Wafer",
+          "price": 111
+        },
+        {
+          "id": "granola",
+          "name": "Granola",
+          "price": 0
+        },
+        {
+          "id": "pacoca",
+          "name": "Paçoca",
+          "price": 0
+        },
+        {
+          "id": "cond",
+          "name": "Leite condensado",
+          "price": 0
+        },
+        {
+          "id": "calda",
+          "name": "Calda de chocolate",
+          "price": 0
+        },
+        {
+          "id": "po",
+          "name": "Leite em pó",
+          "price": 0
+        },
+        {
+          "id": "coco",
+          "name": "Coco ralado",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Complementos do copo 2",
+      "min": 1,
+      "max": 3,
+      "options": [
+        {
+          "id": "morango",
+          "name": "Morango",
+          "price": 0
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 0
+        },
+        {
+          "id": "uva",
+          "name": "Uva",
+          "price": 0
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "ninho",
+          "name": "Creme de ninho",
+          "price": 0
+        },
+        {
+          "id": "avela",
+          "name": "Creme de avelã",
+          "price": 111
+        },
+        {
+          "id": "cupu",
+          "name": "Creme de cupuaçu",
+          "price": 0
+        },
+        {
+          "id": "oreo",
+          "name": "Biscoito de chocolate",
+          "price": 0
+        },
+        {
+          "id": "confete",
+          "name": "Confete",
+          "price": 0
+        },
+        {
+          "id": "wafer",
+          "name": "Wafer",
+          "price": 111
+        },
+        {
+          "id": "granola",
+          "name": "Granola",
+          "price": 0
+        },
+        {
+          "id": "pacoca",
+          "name": "Paçoca",
+          "price": 0
+        },
+        {
+          "id": "cond",
+          "name": "Leite condensado",
+          "price": 0
+        },
+        {
+          "id": "calda",
+          "name": "Calda de chocolate",
+          "price": 0
+        },
+        {
+          "id": "po",
+          "name": "Leite em pó",
+          "price": 0
+        },
+        {
+          "id": "coco",
+          "name": "Coco ralado",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "name": "Turbine seu copo",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "id": "xmor",
+          "name": "Morango extra",
+          "price": 222,
+          "max": 3
+        },
+        {
+          "id": "xavela",
+          "name": "Creme de avelã extra",
+          "price": 333,
+          "max": 2
+        },
+        {
+          "id": "xchan",
+          "name": "Chantilly",
+          "price": 111
+        }
+      ]
+    }
+  ]
+}
