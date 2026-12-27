@@ -30,6 +30,7 @@ export function Footer() {
         {updatedAt && `Preços conferidos em ${updatedAt.split('-').reverse().join('/')}. `}
         Fotos e ilustrações são representações. A montagem final pode variar.
       </p>
+      <p className="wrap footer-credit">Desenvolvido por Arthur Fernandes</p>
     </footer>
   )
 }
