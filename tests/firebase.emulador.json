@@ -1,0 +1,5 @@
+{
+  "projectId": "demo-soares",
+  "apiKey": "emulador",
+  "emulador": { "auth": "http://127.0.0.1:9099", "firestore": "http://127.0.0.1:8080" }
+}

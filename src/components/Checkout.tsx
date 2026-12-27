@@ -1,9 +1,10 @@
-import { useState, type FormEvent, type HTMLAttributes } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type HTMLAttributes } from 'react'
 import { catalog, getProduct, onlyDrinks } from '../data/catalog'
 import { cart, lineUnitPrice, useCart } from '../lib/cart'
 import { feeRange, lineDetails, maskPhone, missingForMinimum, orderText, validate, whatsappUrl, type Errors, type OrderForm } from '../lib/checkout'
 import { storeStatus } from '../lib/hours'
 import { formatBRL } from '../lib/pricing'
+import { recheck } from '../lib/live'
 import { close, go } from '../lib/route'
 import { toast } from '../lib/toast'
 
@@ -61,6 +62,13 @@ export function Checkout() {
   const [f, setF] = useState(draft)
   const [errors, setErrors] = useState<Errors>({})
   const [sent, setSent] = useState(false)
+  // A sacola pode estar aberta há horas: confere os preços antes de escrever o pedido.
+  const before = useRef(subtotal)
+  useEffect(() => { void recheck() }, [])
+  useEffect(() => {
+    if (subtotal !== before.current) toast('A loja atualizou os preços. Confira o total.')
+    before.current = subtotal
+  }, [subtotal])
   const unit = units.find((u) => u.id === f.unitId)
   if (!unit?.whatsapp) return <OfficialChannel />
 

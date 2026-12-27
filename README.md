@@ -1,6 +1,6 @@
 # Soares Açaí: cardápio digital
 
-Site estático em React, Vite e TypeScript. Não há servidor nem chaves. O pedido é montado no site e segue pelo WhatsApp da loja, onde o cliente confirma o envio.
+Site estático em React, Vite e TypeScript. O pedido é montado no site e segue pelo WhatsApp da loja, onde o cliente confirma o envio.
 
 ## Usar
 
@@ -39,13 +39,21 @@ Depois envie as mudanças de `src/data` e `public/fotos` para a `main`: o site s
 - `src/data/catalogo.json` é gerado. Edições manuais ali se perdem na próxima importação. Nomes, descrições, categorias e recortes ficam em `scripts/ajustes.mjs`.
 - Recorte novo sem fundo: salve o PNG em `scripts/recortes/cut-nome.png` e use `cutout: 'nome'` nos ajustes.
 
+## Painel administrativo
+
+Fica em `/admin/`. Os únicos perfis do site são os de administradores, que podem mudar descrições, valores e observações. Clientes não têm conta. A configuração está em [docs/painel.md](docs/painel.md); enquanto `src/data/firebase.json` estiver vazio, o painel fica desligado e o cardápio usa só o catálogo importado.
+
+O que é salvo no painel vale por cima do catálogo e **não se perde** quando você importa de novo. Se a Brendi mudar um preço que foi editado no painel, continua valendo o do painel até alguém tocar em "Original".
+
 ## Onde fica cada coisa
 
 | Pasta | Conteúdo |
 | --- | --- |
 | `src/data` | catálogo em JSON, preços em centavos |
 | `src/lib` | regras: preço, limites, sacola, horário, entrega, mensagem do WhatsApp |
-| `src/components` | telas |
+| `src/components` | telas do cardápio |
+| `src/admin`, `admin/` | painel administrativo |
+| `firestore.rules` | quem pode ler e gravar as edições |
 | `src/styles` | `base`, `home` e `panels` |
 | `scripts` | importação, ajustes editoriais e capturas |
 | `tests` | regras, catálogo, navegação, compra de todos os produtos, Lighthouse |
@@ -62,7 +70,15 @@ node tests/oficial.mjs                                # compra cada produto e co
 node tests/lighthouse.mjs http://localhost:4181/
 ```
 
-O modo demo usa produtos fictícios e mostra uma faixa amarela. **Nunca publique `dist-demo`.**
+O painel é testado com o emulador do Firebase (Java 21 ou mais novo):
+
+```bash
+npx firebase-tools@14 emulators:start --only auth,firestore --project demo-soares
+npm run build:painel && node tests/servidor.mjs dist-painel 4184
+npm run test:painel
+```
+
+O modo demo usa produtos fictícios e mostra uma faixa amarela. **Nunca publique `dist-demo` nem `dist-painel`.**
 
 ## Limites conhecidos
 

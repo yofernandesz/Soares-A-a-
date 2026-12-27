@@ -4,5 +4,7 @@ import './styles/panels.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { App } from './App'
+import { start } from './lib/live'
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
+// Os preços do painel entram antes do primeiro desenho, para ninguém ver um valor trocar na tela.
+void start().then(() => createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>))

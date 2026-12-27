@@ -9,6 +9,7 @@ import { Toaster } from './components/Toast'
 import { builderProduct, catalog, getProduct } from './data/catalog'
 import { droppedOnLoad, useCart } from './lib/cart'
 import { fx } from './lib/enter'
+import { useLive } from './lib/live'
 import { close, useRoute } from './lib/route'
 import { toast } from './lib/toast'
 
@@ -27,6 +28,7 @@ const Bag = lazy(() => loadBag().then((m) => ({ default: m.Bag })))
 export function App() {
   const route = useRoute()
   const { lines } = useCart()
+  useLive()
 
   useEffect(() => {
     // Baixa os painéis com o navegador ocioso, para abrirem na hora.
